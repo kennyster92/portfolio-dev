@@ -1,5 +1,5 @@
 # Whole system: the shell (public gateway) plus one container per mini project.
-#   docker compose up -d --build   ->  http://localhost:8080
+#   docker compose up -d --build   ->  http://localhost:3010 (public: http://dev.kevinceni.ch via Caddy)
 
 x-remote: &remote
   build: &remote-build
@@ -18,7 +18,7 @@ services:
         APP: apps/shell
         NGINX_CONF: shell.conf
     ports:
-      - "${PORT:-8080}:80"
+      - "${PORT:-3010}:80"
     restart: unless-stopped
 
   # One service per mini project. The service MUST be named mfe-<id>, where <id>

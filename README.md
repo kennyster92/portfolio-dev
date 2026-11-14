@@ -172,13 +172,13 @@ Full details are in [`projects/README.md`](projects/README.md).
 The whole system runs with Docker Compose:
 
 ```bash
-docker compose up -d --build      # → http://localhost:8080 (set PORT to change)
+docker compose up -d --build      # → http://localhost:3010 (set PORT to change)
 docker compose down
 ```
 
 ```
                     ┌──────────────── docker network ────────────────┐
-browser ── :8080 ──▶│ shell (nginx)                                  │
+browser ── :3010 ──▶│ shell (nginx)                                  │
                     │  /              → shell build (SPA fallback)   │
                     │  /remotes/<id>/ → proxy ──▶ mfe-<id> (nginx)   │
                     └────────────────────────────────────────────────┘
@@ -197,6 +197,27 @@ browser ── :8080 ──▶│ shell (nginx)                                 
   from the lockfile in a separate layer, so source edits don't re-download packages.
 - Hashed files under `/assets/` are cached for a year. `index.html` and
   `remoteEntry.js` are always revalidated, so a redeploy shows up immediately.
+
+### Public URL — http://dev.kevinceni.ch
+
+Caddy on the server forwards the domain to the shell's host port (3010):
+
+```
+dev.kevinceni.ch ── Caddy :80 ──▶ <server>:3010 ──▶ shell (nginx :80)
+```
+
+1. DNS: an `A` record for `dev.kevinceni.ch` pointing at the server's public IP.
+2. Caddyfile (the `http://` prefix serves plain HTTP; drop it to let Caddy issue a certificate and serve HTTPS):
+
+   ```caddy
+   http://dev.kevinceni.ch {
+       reverse_proxy localhost:3010
+   }
+   ```
+
+   If Caddy runs in a container, use `host.docker.internal:3010` instead and give the Caddy
+   container `extra_hosts: ["host.docker.internal:host-gateway"]`.
+3. Reload Caddy (`systemctl reload caddy`, or `docker exec <caddy> caddy reload --config /etc/caddy/Caddyfile`).
 
 To redeploy a single mini project without touching the shell:
 
