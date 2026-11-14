@@ -6,6 +6,7 @@ import { profile } from "../config/profile";
 const contacts = [
   { label: profile.email, href: `mailto:${profile.email}` },
   { label: "kevinceni.ch", href: profile.links.website },
+  { label: "GitHub", href: profile.links.github },
   { label: "LinkedIn", href: profile.links.linkedin },
   { label: "Instagram", href: profile.links.instagram },
 ];

@@ -7,9 +7,9 @@ export const profile = {
   email: "kevinceni@gmail.com",
   links: {
     website: "https://kevinceni.ch",
-    github: "https://github.com/your-handle",
-    linkedin: "https://www.linkedin.com/in/kevin-ceni-232125149",
-    instagram: "https://www.instagram.com/kevinceni_wildlife",
+    github: "https://github.com/kennyster92",
+    linkedin: "https://www.linkedin.com/in/kevin-ceni-232125149/",
+    instagram: "https://www.instagram.com/kevinceni_wildlife/",
   },
   skills: [
     { group: "Frontend", items: ["React", "TypeScript", "Angular", "Redux", "GraphQL"] },
