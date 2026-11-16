@@ -169,16 +169,29 @@ Full details are in [`projects/README.md`](projects/README.md).
 
 ## Deployment
 
-The whole system runs with Docker Compose:
+The whole system runs with Docker Compose. The shell joins an external Docker network
+called `web`, shared with the server's Caddy, so create it once per machine:
 
 ```bash
-docker compose up -d --build      # → http://localhost:3010 (set PORT to change)
+docker network create web
+```
+
+On the server, no host ports are published. Caddy reaches the shell over `web`:
+
+```bash
+docker compose up -d --build
 docker compose down
+```
+
+Locally, add the override that publishes the shell on a host port:
+
+```bash
+docker compose -f docker-compose.yml -f docker-compose.local.yml up -d --build   # → http://localhost:3010 (set PORT to change)
 ```
 
 ```
                     ┌──────────────── docker network ────────────────┐
-browser ── :3010 ──▶│ shell (nginx)                                  │
+Caddy ── web net ──▶│ shell (nginx)                                  │
                     │  /              → shell build (SPA fallback)   │
                     │  /remotes/<id>/ → proxy ──▶ mfe-<id> (nginx)   │
                     └────────────────────────────────────────────────┘
@@ -198,26 +211,47 @@ browser ── :3010 ──▶│ shell (nginx)                                 
 - Hashed files under `/assets/` are cached for a year. `index.html` and
   `remoteEntry.js` are always revalidated, so a redeploy shows up immediately.
 
-### Public URL — http://dev.kevinceni.ch
+### Public URL — https://dev.kevinceni.ch
 
-Caddy on the server forwards the domain to the shell's host port (3010):
+One Caddy serves every site on the server. It runs as its own Compose project, owns ports
+80/443 and the certificates, and reaches each site by name over the `web` network:
 
 ```
-dev.kevinceni.ch ── Caddy :80 ──▶ <server>:3010 ──▶ shell (nginx :80)
+dev.kevinceni.ch ── Caddy :443 ──(web network)──▶ portfolio-shell:80 (nginx)
 ```
 
 1. DNS: an `A` record for `dev.kevinceni.ch` pointing at the server's public IP.
-2. Caddyfile (the `http://` prefix serves plain HTTP; drop it to let Caddy issue a certificate and serve HTTPS):
+2. Shared Caddy, e.g. `/srv/caddy/docker-compose.yml`:
+
+   ```yaml
+   services:
+     caddy:
+       image: caddy:2
+       restart: unless-stopped
+       ports: ["80:80", "443:443", "443:443/udp"]
+       volumes:
+         - ./Caddyfile:/etc/caddy/Caddyfile:ro
+         - caddy_data:/data        # certificates
+         - caddy_config:/config
+       networks: [web]
+   volumes: { caddy_data: {}, caddy_config: {} }
+   networks: { web: { external: true } }
+   ```
+
+3. Site block in the Caddyfile. Caddy issues the HTTPS certificate on its own:
 
    ```caddy
-   http://dev.kevinceni.ch {
-       reverse_proxy localhost:3010
+   dev.kevinceni.ch {
+       reverse_proxy portfolio-shell:80
    }
    ```
 
-   If Caddy runs in a container, use `host.docker.internal:3010` instead and give the Caddy
-   container `extra_hosts: ["host.docker.internal:host-gateway"]`.
-3. Reload Caddy (`systemctl reload caddy`, or `docker exec <caddy> caddy reload --config /etc/caddy/Caddyfile`).
+   `portfolio-shell` is the shell's alias on the `web` network (set in `docker-compose.yml`).
+   Don't use `localhost:3010` here: inside the Caddy container, `localhost` is Caddy itself.
+4. Reload: `docker exec <caddy> caddy reload --config /etc/caddy/Caddyfile`.
+
+Other sites follow the same pattern: join `web`, give the entry service a unique alias,
+publish no ports, and add a site block.
 
 To redeploy a single mini project without touching the shell:
 

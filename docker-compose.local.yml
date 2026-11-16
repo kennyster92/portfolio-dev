@@ -1,0 +1,7 @@
+# Local use without Caddy: publish the shell on the host.
+#   docker compose -f docker-compose.yml -f docker-compose.local.yml up -d --build
+#   -> http://localhost:3010 (set PORT to change)
+services:
+  shell:
+    ports:
+      - "${PORT:-3010}:80"

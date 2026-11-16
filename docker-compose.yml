@@ -1,5 +1,9 @@
 # Whole system: the shell (public gateway) plus one container per mini project.
-#   docker compose up -d --build   ->  http://localhost:3010 (public: http://dev.kevinceni.ch via Caddy)
+# No host ports are published: a shared Caddy on the external "web" network
+# proxies dev.kevinceni.ch to the shell as portfolio-shell:80.
+#   docker network create web        # once per machine
+#   docker compose up -d --build                                            # server
+#   docker compose -f docker-compose.yml -f docker-compose.local.yml up -d --build   # local -> http://localhost:3010
 
 x-remote: &remote
   build: &remote-build
@@ -17,9 +21,12 @@ services:
       args:
         APP: apps/shell
         NGINX_CONF: shell.conf
-    ports:
-      - "${PORT:-3010}:80"
     restart: unless-stopped
+    networks:
+      default: {}
+      web:
+        # The name Caddy uses to reach the shell. Must be unique on the "web" network.
+        aliases: [portfolio-shell]
 
   # One service per mini project. The service MUST be named mfe-<id>, where <id>
   # is the project folder and its id in apps/shell/src/projects/registry.ts.
@@ -72,3 +79,8 @@ services:
     build:
       <<: *remote-build
       args: { APP: projects/spark-analytics, NGINX_CONF: remote.conf }
+
+networks:
+  # Shared with the server's Caddy; created once with `docker network create web`.
+  web:
+    external: true
