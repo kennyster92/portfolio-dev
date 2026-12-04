@@ -27,7 +27,13 @@ export default defineConfig(({ command }) => ({
       },
     }),
   ],
-  server: { port: PORT, strictPort: true, origin: `http://localhost:${PORT}` },
+  server: {
+    port: PORT,
+    strictPort: true,
+    origin: `http://localhost:${PORT}`,
+    // Same-origin /api in standalone dev, as in production (see apps/api).
+    proxy: { "/api": "http://localhost:4000" },
+  },
   preview: { port: PORT, strictPort: true },
   build: { target: "esnext" },
 }));

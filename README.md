@@ -5,7 +5,7 @@ A personal developer portfolio built as a **microfrontend platform**. A lightwei
 **mini project** — a small, independently built app that showcases one skill — at runtime
 via [Module Federation](https://module-federation.io/).
 
-**Stack:** React 19 · TypeScript · Vite 8 · Tailwind CSS 4 · React Router · Module Federation (`@module-federation/vite`) · pnpm workspaces
+**Stack:** React 19 · TypeScript · Vite 8 · Tailwind CSS 4 · React Router · Module Federation (`@module-federation/vite`) · pnpm workspaces · Fastify · PostgreSQL
 
 ---
 
@@ -33,6 +33,11 @@ portfolio-dev/
 │           ├── components/     # Layout, ProjectCard, StatusBadge, ThemeToggle
 │           ├── lib/theme.tsx   # Light/dark theme context
 │           └── styles/index.css# Tailwind + design tokens
+│   └── api/                    # Backend: one API per mini project, on PostgreSQL
+│       └── src/
+│           ├── server.ts       # Entry: wait for the database, seed, listen
+│           ├── seed.ts         # Creates and fills each project's schema
+│           └── projects/<id>/  # schema.sql, seed.ts, routes.ts per mini project
 ├── packages/
 │   └── mfe-contract/           # Shared TypeScript contract between shell and remotes
 ├── projects/
@@ -40,8 +45,9 @@ portfolio-dev/
 │   └── README.md               # How to add a mini project
 ├── docker/
 │   ├── Dockerfile              # Multi-stage build for any workspace → nginx
+│   ├── api.Dockerfile          # The API (apps/api)
 │   └── nginx/                  # shell.conf (gateway + SPA), remote.conf (static)
-├── docker-compose.yml          # Whole system: shell + one container per mini project
+├── docker-compose.yml          # Whole system: shell, one container per mini project, API, Postgres
 ├── package.json                # Root scripts
 ├── pnpm-workspace.yaml         # Workspaces: apps/*, projects/*, packages/*
 └── tsconfig.base.json          # Shared compiler options
@@ -49,7 +55,7 @@ portfolio-dev/
 
 | Folder | Role |
 | --- | --- |
-| `apps/` | Deployable host applications. Today only the `shell`. |
+| `apps/` | Deployable applications: the `shell` (host) and the `api` (backend for the mini projects). |
 | `projects/` | One folder per mini project. Each is its own Vite app and federation **remote**, built and deployed independently. |
 | `packages/` | Code shared at build time. `@portfolio/mfe-contract` defines the types both sides agree on. |
 
@@ -141,17 +147,145 @@ Name, role, tagline, location, email, social links and skill groups shown by the
 
 ---
 
+## Backend API — `apps/api`
+
+One Fastify service backs all mini projects. Each project has its own folder, its own
+Postgres schema and its own route group, so the APIs stay independent of each other:
+
+```
+apps/api/src/projects/<id>/
+├── schema.sql   # tables of the Postgres schema <id with underscores>
+├── seed.ts      # generates the project's data
+└── routes.ts    # endpoints, mounted at /api/<id>/
+```
+
+| Project | Generated data | Endpoints under `/api/<id>` |
+| --- | --- | --- |
+| `scatter-plot` | 250,000 points in 8 clusters | `/points` (box, category and value filters, column arrays), `/aggregate` (grid binning), `/points/:id`, `/categories`, `/stats` |
+| `component-library` | 5,000 employees | `/employees` (paging, sorting, filters), `/employees/:id`, `/options/:field` (searchable select) |
+| `task-board` | 6 boards, 3,000 tasks, 8,000 comments, 24 users | `/boards`, `/boards/:id` (columns with cards), `/tasks`, `/tasks/:id`, `/users` |
+| `api-explorer` | 1,000 customers, 500 products, 10,000 orders, 30,000 order lines | `/customers`, `/customers/:id/orders`, `/orders`, `/orders/:id/items`, `/products`, `/reports/revenue` |
+| `search-catalogue` | 20,000 products | `/products` (full-text search, facets, highlighting), `/products/:id`, `/suggest` |
+| `admin-auth` | 2,500 users, 4 roles, 15,000 audit entries | `/users`, `/users/:id`, `/roles`, `/audit-log`, `/audit-log/actions` |
+| `kafka-stream` | 60,000 events on 3 topics, 4 consumer groups | `/topics`, `/events` (cursor), `/throughput`, `/consumer-groups` (lag) |
+| `spark-analytics` | 150,000 trips, 60 zones, 400 job runs | `/trips`, `/zones`, `/aggregations/{summary,daily,hourly,zones,routes}`, `/jobs`, `/jobs/:id` |
+
+`GET /api` lists every endpoint with the row count of each project, and `GET /api/health`
+checks the database connection. Every route except `/api/health` and the login needs an
+access token (see [Authentication](#authentication)). Query parameters are documented next to each route in
+`routes.ts`; an invalid one returns `400` with the offending field.
+
+- **Conventions.** JSON keys are camelCase. Lists take `page` and `pageSize` (max 200)
+  and return `{ items, total, page, pageSize, pageCount }`; most also take `sort` and
+  `order`. Multi-value filters are comma-separated (`department=Design,Legal`).
+- **Read-only.** Every project endpoint is a `GET`; nothing can be changed through them.
+- **`api-explorer` simulation.** Any endpoint of that project accepts `delay`, `jitter`
+  (ms), `failRate` (0–1), `failStatus` and `maxAge` (seconds of private browser caching), and
+  answers with an `ETag`, so slow, flaky and cached requests can be compared.
+- **Search.** `search-catalogue` uses Postgres full-text search (a generated `tsvector`
+  column with a GIN index). `titleHighlight` and `snippet` contain `<mark>` tags around
+  the matches.
+
+### Authentication
+
+Callers log in with an account and send the returned JWT with every request:
+
+```ts
+const login = await fetch("/api/auth/login", {
+  method: "POST",
+  headers: { "Content-Type": "application/json" },
+  body: JSON.stringify({ email, password }),
+});
+const { accessToken, expiresIn } = await login.json(); // expiresIn: seconds, 3600 by default
+
+const res = await fetch("/api/task-board/boards", {
+  headers: { Authorization: `Bearer ${accessToken}` },
+});
+```
+
+| Route | |
+| --- | --- |
+| `POST /api/auth/login` | `{ email, password }` → `{ accessToken, tokenType: "Bearer", expiresIn }`. `401` for wrong credentials, `403` for a disabled account, `429` after 10 attempts per minute. |
+| `GET /api/auth/me` | The account behind the token. |
+| anything else without a valid token | `401`. Log in again when a token has expired; there is no refresh token. |
+
+- **Accounts** are stored in the `auth.accounts` table with a scrypt password hash. The
+  seeder never touches that schema, so reseeding keeps them.
+- **The configured account.** On start the API creates the account named by
+  `API_ACCOUNT_EMAIL` / `API_ACCOUNT_PASSWORD`, or updates its password when the variable
+  changed. In development these default to `demo@example.com` / `demo-password-123` and
+  `JWT_SECRET` to a fixed development value. With `NODE_ENV=production` (the Docker
+  image) all three must be set, or the API exits with an error.
+- **Enabled flag.** A disabled account cannot log in, and tokens it already holds stop
+  working on the next request: the account is checked on every call.
+- **Tokens** are signed with HS256 and `JWT_SECRET`. Changing the secret invalidates
+  every token.
+
+```bash
+pnpm --filter api account list
+pnpm --filter api account add someone@example.com      # prints a generated password once
+pnpm --filter api account disable someone@example.com
+pnpm --filter api account enable someone@example.com
+# on the server: docker compose exec api node src/accounts.ts list
+```
+
+A mini project that logs in from the browser has to ship the credentials in its
+JavaScript, where any visitor can read them. The token then keeps out anonymous scripts
+and crawlers, but not someone who opens the dev tools; that needs a login form where
+visitors enter credentials themselves.
+
+### Seeding
+
+On start the API creates each project's schema and fills it, about 560,000 rows in
+20–30 seconds on the first run. Later starts skip projects whose data is up to date and
+rebuild only those whose `schema.sql` or `seed.ts` changed. The data is generated with a
+fixed seed, so every run produces the same names, products and tasks; timestamps are
+relative to the moment of seeding.
+
+```bash
+pnpm seed                       # bring the data up to date without starting the API
+pnpm seed --force               # regenerate everything
+pnpm seed --force task-board    # regenerate one project
+SEED_SCALE=0.1 pnpm seed        # a tenth of the rows (2 doubles them)
+```
+
+### Calling it from a mini project
+
+Use a path on the page's own origin; it works in dev and in production without CORS:
+
+```ts
+const res = await fetch("/api/search-catalogue/products?q=desk&category=Furniture", {
+  headers: { Authorization: `Bearer ${accessToken}` },
+});
+```
+
+In development the Vite dev servers (shell and every mini project) forward `/api` to
+`localhost:4000`. In production the shell's nginx forwards it to the `api` container.
+
+### Adding an API for a new mini project
+
+1. Create `apps/api/src/projects/<id>/` with `schema.sql`, `seed.ts`, `routes.ts` and
+   an `index.ts` (copy an existing folder).
+2. Add it to the list in `apps/api/src/projects/index.ts`.
+
+---
+
 ## Getting started
 
-Requires Node 20+ and pnpm.
+Requires Node 24+, pnpm and Docker (for the database).
 
 ```bash
 pnpm install
 pnpm dev          # shell only → http://localhost:5173
-pnpm dev:all      # shell + every mini project in parallel
+pnpm db           # start Postgres on localhost:5432 (set DB_PORT to change)
+pnpm dev:all      # shell + every mini project + API (http://localhost:4000/api)
 pnpm build        # build all workspaces
 pnpm typecheck
 ```
+
+The API reads `PORT`, `DATABASE_URL`, `SEED_SCALE` and the auth settings from the environment or from
+`apps/api/.env` (see `apps/api/.env.example`). Node runs its TypeScript sources directly,
+so it has no build step.
 
 ## Adding a mini project
 
@@ -194,6 +328,7 @@ docker compose -f docker-compose.yml -f docker-compose.local.yml up -d --build  
 Caddy ── web net ──▶│ shell (nginx)                                  │
                     │  /              → shell build (SPA fallback)   │
                     │  /remotes/<id>/ → proxy ──▶ mfe-<id> (nginx)   │
+                    │  /api/          → proxy ──▶ api ──▶ db         │
                     └────────────────────────────────────────────────┘
 ```
 
@@ -205,6 +340,14 @@ Caddy ── web net ──▶│ shell (nginx)                                 
 - **`mfe-<id>`** containers each serve one mini project's static build. Mini projects
   are built with `base: /remotes/<id>/`, so everything loads from one origin and no CORS
   setup is needed.
+- **`api`** serves `/api/…` for all mini projects and **`db`** is its Postgres. Neither
+  is published; the database keeps its data in the `db-data` volume. Its password
+  defaults to `portfolio` and can be set with `POSTGRES_PASSWORD` before the first start
+  (Postgres only reads it when the volume is created).
+- **Required before deploying:** set `JWT_SECRET`, `API_ACCOUNT_EMAIL` and
+  `API_ACCOUNT_PASSWORD` in the stack's environment (see
+  [Authentication](#authentication)). Without them the `api` container exits on start;
+  the shell and the mini projects still run.
 - **`docker/Dockerfile`** is shared by all services: the `APP` build arg picks the
   workspace to build and `NGINX_CONF` picks the server config. Dependencies are fetched
   from the lockfile in a separate layer, so source edits don't re-download packages.

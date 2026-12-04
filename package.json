@@ -4,6 +4,8 @@
   "type": "module",
   "scripts": {
     "dev": "pnpm --filter shell dev",
+    "db": "docker compose -f docker-compose.yml -f docker-compose.local.yml up -d --wait db",
+    "seed": "pnpm --filter api seed",
     "dev:all": "pnpm -r --parallel --filter \"./apps/*\" --filter \"./projects/*\" dev",
     "build": "pnpm -r build",
     "preview": "pnpm --filter shell preview",

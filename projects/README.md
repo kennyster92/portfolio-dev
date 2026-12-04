@@ -20,6 +20,14 @@ cp -r projects/_template projects/task-board
    the shell at `/remotes/<folder name>/`, so the folder name, registry `id` and
    service suffix must match.
 
+## Data
+
+Each project has its own read-only API with generated data at `/api/<folder name>/`
+(for example `/api/task-board/boards`), served by `apps/api`. Calls need a JWT from
+`POST /api/auth/login`. See the
+[root README](../README.md#backend-api--appsapi) for the endpoints and for how to add
+an API for a new project.
+
 ## Contract
 
 A remote exposes `./App`, whose default export is a React component receiving

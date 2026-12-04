@@ -19,7 +19,13 @@ export default defineConfig({
       },
     }),
   ],
-  server: { port: 5173, strictPort: true },
+  server: {
+    port: 5173,
+    strictPort: true,
+    // Mini projects call /api/<id>/… on the page's origin; in production the
+    // shell's nginx forwards it to the API container (see docker/nginx/shell.conf).
+    proxy: { "/api": "http://localhost:4000" },
+  },
   preview: { port: 5173, strictPort: true },
   build: { target: "esnext" },
 });
