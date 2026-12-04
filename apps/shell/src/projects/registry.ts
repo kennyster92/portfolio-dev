@@ -21,12 +21,12 @@ export function remoteEntry(id: string, devPort: number) {
  */
 export const projects: ProjectManifest[] = [
   {
-    id: "scatter-plot",
-    title: "Large-scale Data Visualisation",
-    summary: "Interactive scatter plot of up to 500,000 points with zoom, filtering and Canvas/WebGL rendering.",
-    tags: ["React", "WebGL", "Web Workers", "Performance"],
+    id: "globe-3d",
+    title: "3D Globe",
+    summary: "Interactive 3D Earth showing 250,000 animal observations by group, with filtering and WebGL rendering.",
+    tags: ["React", "WebGL", "three.js", "Performance"],
     status: "wip",
-    remote: { name: "scatter_plot", entry: remoteEntry("scatter-plot", 5174) },
+    remote: { name: "globe_3d", entry: remoteEntry("globe-3d", 5174) },
   },
   {
     id: "component-library",

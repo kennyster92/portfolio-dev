@@ -5,7 +5,7 @@ import { basename } from "node:path";
 import { defineConfig } from "vite";
 
 // Must match `remote.name` in apps/shell/src/projects/registry.ts (snake_case).
-const NAME = "scatter_plot";
+const NAME = "globe_3d";
 // Unique per project; the shell's registry points at http://localhost:<PORT>/remoteEntry.js.
 const PORT = 5174;
 

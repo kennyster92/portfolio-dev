@@ -161,7 +161,7 @@ apps/api/src/projects/<id>/
 
 | Project | Generated data | Endpoints under `/api/<id>` |
 | --- | --- | --- |
-| `scatter-plot` | 250,000 points in 8 clusters | `/points` (box, category and value filters, column arrays), `/aggregate` (grid binning), `/points/:id`, `/categories`, `/stats` |
+| `globe-3d` | 250,000 animal observations with GPS positions: 83 species in 8 animal groups, 33 regions | `/observations` (box, group, species and date filters; column arrays per group), `/observations/:id`, `/aggregate` (grid cells per group), `/timeline`, `/groups`, `/species`, `/regions`, `/stats` |
 | `component-library` | 5,000 employees | `/employees` (paging, sorting, filters), `/employees/:id`, `/options/:field` (searchable select) |
 | `task-board` | 6 boards, 3,000 tasks, 8,000 comments, 24 users | `/boards`, `/boards/:id` (columns with cards), `/tasks`, `/tasks/:id`, `/users` |
 | `api-explorer` | 1,000 customers, 500 products, 10,000 orders, 30,000 order lines | `/customers`, `/customers/:id/orders`, `/orders`, `/orders/:id/items`, `/products`, `/reports/revenue` |
