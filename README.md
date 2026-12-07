@@ -164,11 +164,7 @@ apps/api/src/projects/<id>/
 | `globe-3d` | 250,000 animal observations with GPS positions: 83 species in 8 animal groups, 33 regions | `/observations` (box, group, species and date filters; column arrays per group), `/observations/:id`, `/aggregate` (grid cells per group), `/timeline`, `/groups`, `/species`, `/regions`, `/stats` |
 | `component-library` | 5,000 employees | `/employees` (paging, sorting, filters), `/employees/:id`, `/options/:field` (searchable select) |
 | `task-board` | 6 boards, 3,000 tasks, 8,000 comments, 24 users | `/boards`, `/boards/:id` (columns with cards), `/tasks`, `/tasks/:id`, `/users` |
-| `api-explorer` | 1,000 customers, 500 products, 10,000 orders, 30,000 order lines | `/customers`, `/customers/:id/orders`, `/orders`, `/orders/:id/items`, `/products`, `/reports/revenue` |
 | `search-catalogue` | 20,000 products | `/products` (full-text search, facets, highlighting), `/products/:id`, `/suggest` |
-| `admin-auth` | 2,500 users, 4 roles, 15,000 audit entries | `/users`, `/users/:id`, `/roles`, `/audit-log`, `/audit-log/actions` |
-| `kafka-stream` | 60,000 events on 3 topics, 4 consumer groups | `/topics`, `/events` (cursor), `/throughput`, `/consumer-groups` (lag) |
-| `spark-analytics` | 150,000 trips, 60 zones, 400 job runs | `/trips`, `/zones`, `/aggregations/{summary,daily,hourly,zones,routes}`, `/jobs`, `/jobs/:id` |
 
 `GET /api` lists every endpoint with the row count of each project, and `GET /api/health`
 checks the database connection. Every route except `/api/health` and the login needs an
@@ -179,9 +175,6 @@ access token (see [Authentication](#authentication)). Query parameters are docum
   and return `{ items, total, page, pageSize, pageCount }`; most also take `sort` and
   `order`. Multi-value filters are comma-separated (`department=Design,Legal`).
 - **Read-only.** Every project endpoint is a `GET`; nothing can be changed through them.
-- **`api-explorer` simulation.** Any endpoint of that project accepts `delay`, `jitter`
-  (ms), `failRate` (0–1), `failStatus` and `maxAge` (seconds of private browser caching), and
-  answers with an `ETag`, so slow, flaky and cached requests can be compared.
 - **Search.** `search-catalogue` uses Postgres full-text search (a generated `tsvector`
   column with a GIN index). `titleHighlight` and `snippet` contain `<mark>` tags around
   the matches.
@@ -236,8 +229,8 @@ visitors enter credentials themselves.
 
 ### Seeding
 
-On start the API creates each project's schema and fills it, about 560,000 rows in
-20–30 seconds on the first run. Later starts skip projects whose data is up to date and
+On start the API creates each project's schema and fills it, about 290,000 rows in
+about 20 seconds on the first run. Later starts skip projects whose data is up to date and
 rebuild only those whose `schema.sql` or `seed.ts` changed. The data is generated with a
 fixed seed, so every run produces the same names, products and tasks; timestamps are
 relative to the moment of seeding.

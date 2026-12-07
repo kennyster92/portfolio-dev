@@ -23,8 +23,6 @@ export const csvInt = csv.pipe(z.array(z.coerce.number<string>().int()));
 /** `?inStock=true` */
 export const bool = z.enum(["true", "false", "1", "0"]).transform((v) => v === "true" || v === "1");
 
-export const isoDate = z.coerce.date();
-
 export const idParams = z.object({ id: z.coerce.number().int().positive() });
 
 /** Collects WHERE conditions and their parameters. Write `?` for each value. */

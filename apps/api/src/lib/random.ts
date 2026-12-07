@@ -22,12 +22,6 @@ export function email(first: string, last: string, n: number) {
   return `${clean(first)}.${clean(last)}${n}@example.com`;
 }
 
-/** Address from the ranges reserved for documentation (RFC 5737). */
-export function ip(faker: Faker) {
-  const net = faker.helpers.arrayElement(["192.0.2", "198.51.100", "203.0.113"]);
-  return `${net}.${faker.number.int({ min: 1, max: 254 })}`;
-}
-
 export function round(value: number, digits = 2) {
   const f = 10 ** digits;
   return Math.round(value * f) / f;
