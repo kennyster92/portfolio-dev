@@ -165,6 +165,7 @@ apps/api/src/projects/<id>/
 | `component-library` | 5,000 employees | `/employees` (paging, sorting, filters), `/employees/:id`, `/options/:field` (searchable select) |
 | `task-board` | 6 boards, 3,000 tasks, 8,000 comments, 24 users | `/boards`, `/boards/:id` (columns with cards), `/tasks`, `/tasks/:id`, `/users` |
 | `search-catalogue` | 20,000 products | `/products` (full-text search, facets, highlighting), `/products/:id`, `/suggest` |
+| `municipal-finance` | Real open data: finance indicators per year for the municipalities of Zurich (160; 7 indicators, 1990–2026), Ticino (106; 8 indicators, 2010–2026) and Bern (335; 8 indicators, 2012–2026), and the 2018 tax burden of 4 model households at 24 income levels in 2,222 Swiss municipalities | `/cantons`, `/cantons/:canton/indicators`, `/cantons/:canton/municipalities` (ranking), `/cantons/:canton/summary`, `/municipalities/:bfs`, `…/series`, `…/peers`, `/ch/meta`, `/ch/municipalities`, `/ch/compare`, `/ch/curve`, `/ch/ranking` |
 
 `GET /api` lists every endpoint with the row count of each project, and `GET /api/health`
 checks the database connection. Every route except `/api/health` and the login needs an
@@ -229,11 +230,20 @@ visitors enter credentials themselves.
 
 ### Seeding
 
-On start the API creates each project's schema and fills it, about 290,000 rows in
-about 20 seconds on the first run. Later starts skip projects whose data is up to date and
+On start the API creates each project's schema and fills it, about 580,000 rows in
+about 25 seconds on the first run. Later starts skip projects whose data is up to date and
 rebuild only those whose `schema.sql` or `seed.ts` changed. The data is generated with a
 fixed seed, so every run produces the same names, products and tasks; timestamps are
 relative to the moment of seeding.
+
+`municipal-finance` is the exception: it loads real figures from the `.tsv` files in
+`apps/api/src/projects/municipal-finance/data/`, built from the finance statistics of the
+cantons of Zurich, Ticino and Bern and from the Federal Tax Administration. `data/build.py`
+downloads the sources and rebuilds the files (it needs Python with `openpyxl` and `xlrd`);
+bump `DATA_VERSION` in its `seed.ts` afterwards so running databases are reseeded. The
+cantons share indicator keys where the concept is the same (`tax_rate`, `tax_capacity`,
+`net_assets`, …), but each has its own list, years and definitions: see
+`/cantons/:canton/indicators`.
 
 ```bash
 pnpm seed                       # bring the data up to date without starting the API

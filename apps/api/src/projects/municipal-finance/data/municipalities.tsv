@@ -1,0 +1,602 @@
+canton	bfs	name	district	region	population	population_year
+ZH	1	Aeugst am Albis	Affoltern	Knonaueramt	2002	2025
+ZH	2	Affoltern am Albis	Affoltern	Knonaueramt	12866	2025
+ZH	3	Bonstetten	Affoltern	Knonaueramt	5657	2025
+ZH	4	Hausen am Albis	Affoltern	Knonaueramt	3951	2025
+ZH	5	Hedingen	Affoltern	Knonaueramt	3972	2025
+ZH	6	Kappel am Albis	Affoltern	Knonaueramt	1376	2025
+ZH	7	Knonau	Affoltern	Knonaueramt	2514	2025
+ZH	8	Maschwanden	Affoltern	Knonaueramt	669	2025
+ZH	9	Mettmenstetten	Affoltern	Knonaueramt	5837	2025
+ZH	10	Obfelden	Affoltern	Knonaueramt	6066	2025
+ZH	11	Ottenbach	Affoltern	Knonaueramt	3026	2025
+ZH	12	Rifferswil	Affoltern	Knonaueramt	1213	2025
+ZH	13	Stallikon	Affoltern	Knonaueramt	3891	2025
+ZH	14	Wettswil am Albis	Affoltern	Knonaueramt	5402	2025
+ZH	22	Benken (ZH)	Andelfingen	Weinland	894	2025
+ZH	23	Berg am Irchel	Andelfingen	Weinland	597	2025
+ZH	24	Buch am Irchel	Andelfingen	Weinland	1062	2025
+ZH	25	Dachsen	Andelfingen	Weinland	1898	2025
+ZH	26	Dorf	Andelfingen	Weinland	739	2025
+ZH	27	Feuerthalen	Andelfingen	Weinland	3883	2025
+ZH	28	Flaach	Andelfingen	Weinland	1564	2025
+ZH	29	Flurlingen	Andelfingen	Weinland	1492	2025
+ZH	31	Henggart	Andelfingen	Weinland	2361	2025
+ZH	33	Kleinandelfingen	Andelfingen	Weinland	2270	2025
+ZH	34	Laufen-Uhwiesen	Andelfingen	Weinland	1839	2025
+ZH	35	Marthalen	Andelfingen	Weinland	2027	2025
+ZH	37	Ossingen	Andelfingen	Weinland	1845	2025
+ZH	38	Rheinau	Andelfingen	Weinland	1326	2025
+ZH	39	Thalheim an der Thur	Andelfingen	Weinland	1022	2025
+ZH	40	Trüllikon	Andelfingen	Weinland	1132	2025
+ZH	41	Truttikon	Andelfingen	Weinland	468	2025
+ZH	43	Volken	Andelfingen	Weinland	386	2025
+ZH	51	Bachenbülach	Bülach	Zürcher Unterland	4416	2025
+ZH	52	Bassersdorf	Bülach	Glattal	12317	2025
+ZH	53	Bülach	Bülach	Zürcher Unterland	24500	2025
+ZH	54	Dietlikon	Bülach	Glattal	8014	2025
+ZH	55	Eglisau	Bülach	Zürcher Unterland	5771	2025
+ZH	56	Embrach	Bülach	Zürcher Unterland	10408	2025
+ZH	57	Freienstein-Teufen	Bülach	Zürcher Unterland	2360	2025
+ZH	58	Glattfelden	Bülach	Zürcher Unterland	5548	2025
+ZH	59	Hochfelden	Bülach	Zürcher Unterland	2025	2025
+ZH	60	Höri	Bülach	Zürcher Unterland	3667	2025
+ZH	61	Hüntwangen	Bülach	Zürcher Unterland	1141	2025
+ZH	62	Kloten	Bülach	Glattal	21971	2025
+ZH	63	Lufingen	Bülach	Zürcher Unterland	2862	2025
+ZH	64	Nürensdorf	Bülach	Glattal	5826	2025
+ZH	65	Oberembrach	Bülach	Zürcher Unterland	1088	2025
+ZH	66	Opfikon	Bülach	Glattal	21366	2025
+ZH	67	Rafz	Bülach	Zürcher Unterland	4784	2025
+ZH	68	Rorbas	Bülach	Zürcher Unterland	3071	2025
+ZH	69	Wallisellen	Bülach	Glattal	17756	2025
+ZH	70	Wasterkingen	Bülach	Zürcher Unterland	584	2025
+ZH	71	Wil (ZH)	Bülach	Zürcher Unterland	1597	2025
+ZH	72	Winkel	Bülach	Zürcher Unterland	5104	2025
+ZH	81	Bachs	Dielsdorf	Zürcher Unterland	657	2025
+ZH	82	Boppelsen	Dielsdorf	Furttal	1430	2025
+ZH	83	Buchs (ZH)	Dielsdorf	Furttal	6797	2025
+ZH	84	Dällikon	Dielsdorf	Furttal	4458	2025
+ZH	85	Dänikon	Dielsdorf	Furttal	1849	2025
+ZH	86	Dielsdorf	Dielsdorf	Zürcher Unterland	6799	2025
+ZH	87	Hüttikon	Dielsdorf	Furttal	952	2025
+ZH	88	Neerach	Dielsdorf	Zürcher Unterland	3348	2025
+ZH	89	Niederglatt	Dielsdorf	Zürcher Unterland	5506	2025
+ZH	90	Niederhasli	Dielsdorf	Zürcher Unterland	9819	2025
+ZH	91	Niederweningen	Dielsdorf	Zürcher Unterland	3273	2025
+ZH	92	Oberglatt	Dielsdorf	Zürcher Unterland	7713	2025
+ZH	93	Oberweningen	Dielsdorf	Zürcher Unterland	1896	2025
+ZH	94	Otelfingen	Dielsdorf	Furttal	2852	2025
+ZH	95	Regensberg	Dielsdorf	Zürcher Unterland	481	2025
+ZH	96	Regensdorf	Dielsdorf	Furttal	20636	2025
+ZH	97	Rümlang	Dielsdorf	Glattal	8355	2025
+ZH	98	Schleinikon	Dielsdorf	Zürcher Unterland	891	2025
+ZH	99	Schöfflisdorf	Dielsdorf	Zürcher Unterland	1419	2025
+ZH	100	Stadel	Dielsdorf	Zürcher Unterland	2494	2025
+ZH	101	Steinmaur	Dielsdorf	Zürcher Unterland	3753	2025
+ZH	102	Weiach	Dielsdorf	Zürcher Unterland	2119	2025
+ZH	111	Bäretswil	Hinwil	Zürcher Oberland	5132	2025
+ZH	112	Bubikon	Hinwil	Zürcher Oberland	7672	2025
+ZH	113	Dürnten	Hinwil	Zürcher Oberland	8021	2025
+ZH	114	Fischenthal	Hinwil	Zürcher Oberland	2686	2025
+ZH	115	Gossau (ZH)	Hinwil	Zürcher Oberland	10598	2025
+ZH	116	Grüningen	Hinwil	Zürcher Oberland	3926	2025
+ZH	117	Hinwil	Hinwil	Zürcher Oberland	11923	2025
+ZH	118	Rüti (ZH)	Hinwil	Zürcher Oberland	13115	2025
+ZH	119	Seegräben	Hinwil	Zürcher Oberland	1467	2025
+ZH	120	Wald (ZH)	Hinwil	Zürcher Oberland	10663	2025
+ZH	121	Wetzikon (ZH)	Hinwil	Zürcher Oberland	27250	2025
+ZH	131	Adliswil	Horgen	Zimmerberg	19856	2025
+ZH	135	Kilchberg (ZH)	Horgen	Zimmerberg	9528	2025
+ZH	136	Langnau am Albis	Horgen	Zimmerberg	8085	2025
+ZH	137	Oberrieden	Horgen	Zimmerberg	5396	2025
+ZH	138	Richterswil	Horgen	Zimmerberg	14509	2025
+ZH	139	Rüschlikon	Horgen	Zimmerberg	6450	2025
+ZH	141	Thalwil	Horgen	Zimmerberg	18805	2025
+ZH	151	Erlenbach (ZH)	Meilen	Pfannenstiel	5745	2025
+ZH	152	Herrliberg	Meilen	Pfannenstiel	6785	2025
+ZH	153	Hombrechtikon	Meilen	Pfannenstiel	9235	2025
+ZH	154	Küsnacht (ZH)	Meilen	Pfannenstiel	15142	2025
+ZH	155	Männedorf	Meilen	Pfannenstiel	11742	2025
+ZH	156	Meilen	Meilen	Pfannenstiel	14943	2025
+ZH	157	Oetwil am See	Meilen	Pfannenstiel	5184	2025
+ZH	158	Stäfa	Meilen	Pfannenstiel	15211	2025
+ZH	159	Uetikon am See	Meilen	Pfannenstiel	6731	2025
+ZH	160	Zumikon	Meilen	Pfannenstiel	5775	2025
+ZH	161	Zollikon	Meilen	Pfannenstiel	13704	2025
+ZH	172	Fehraltorf	Pfäffikon	Zürcher Oberland	6934	2025
+ZH	173	Hittnau	Pfäffikon	Zürcher Oberland	3959	2025
+ZH	176	Lindau	Pfäffikon	Winterthur und Umgebung	5881	2025
+ZH	177	Pfäffikon	Pfäffikon	Zürcher Oberland	12836	2025
+ZH	178	Russikon	Pfäffikon	Zürcher Oberland	4679	2025
+ZH	180	Weisslingen	Pfäffikon	Winterthur und Umgebung	3461	2025
+ZH	181	Wila	Pfäffikon	Zürcher Oberland	2201	2025
+ZH	182	Wildberg	Pfäffikon	Zürcher Oberland	1015	2025
+ZH	191	Dübendorf	Uster	Glattal	33142	2025
+ZH	192	Egg	Uster	Pfannenstiel	8726	2025
+ZH	193	Fällanden	Uster	Glattal	9604	2025
+ZH	194	Greifensee	Uster	Glattal	5397	2025
+ZH	195	Maur	Uster	Glattal	10851	2025
+ZH	196	Mönchaltorf	Uster	Zürcher Oberland	4442	2025
+ZH	197	Schwerzenbach	Uster	Glattal	5255	2025
+ZH	198	Uster	Uster	Zürcher Oberland	36941	2025
+ZH	199	Volketswil	Uster	Glattal	19906	2025
+ZH	200	Wangen-Brüttisellen	Uster	Glattal	8256	2025
+ZH	211	Altikon	Winterthur	Winterthur und Umgebung	759	2025
+ZH	213	Brütten	Winterthur	Winterthur und Umgebung	2275	2025
+ZH	214	Dägerlen	Winterthur	Winterthur und Umgebung	1204	2025
+ZH	215	Dättlikon	Winterthur	Winterthur und Umgebung	843	2025
+ZH	216	Dinhard	Winterthur	Winterthur und Umgebung	1727	2025
+ZH	218	Ellikon an der Thur	Winterthur	Winterthur und Umgebung	1025	2025
+ZH	219	Elsau	Winterthur	Winterthur und Umgebung	3940	2025
+ZH	220	Hagenbuch	Winterthur	Winterthur und Umgebung	1163	2025
+ZH	221	Hettlingen	Winterthur	Winterthur und Umgebung	3208	2025
+ZH	223	Neftenbach	Winterthur	Winterthur und Umgebung	5773	2025
+ZH	224	Pfungen	Winterthur	Winterthur und Umgebung	4166	2025
+ZH	225	Rickenbach (ZH)	Winterthur	Winterthur und Umgebung	2892	2025
+ZH	226	Schlatt (ZH)	Winterthur	Winterthur und Umgebung	787	2025
+ZH	227	Seuzach	Winterthur	Winterthur und Umgebung	7973	2025
+ZH	228	Turbenthal	Winterthur	Winterthur und Umgebung	5359	2025
+ZH	230	Winterthur	Winterthur	Winterthur und Umgebung	120491	2025
+ZH	231	Zell (ZH)	Winterthur	Winterthur und Umgebung	6846	2025
+ZH	241	Aesch (ZH)	Dietikon	Limmattal	1643	2025
+ZH	242	Birmensdorf (ZH)	Dietikon	Limmattal	7561	2025
+ZH	243	Dietikon	Dietikon	Limmattal	28260	2025
+ZH	244	Geroldswil	Dietikon	Limmattal	5384	2025
+ZH	245	Oberengstringen	Dietikon	Limmattal	7050	2025
+ZH	246	Oetwil an der Limmat	Dietikon	Limmattal	2603	2025
+ZH	247	Schlieren	Dietikon	Limmattal	20421	2025
+ZH	248	Uitikon	Dietikon	Limmattal	5738	2025
+ZH	249	Unterengstringen	Dietikon	Limmattal	4350	2025
+ZH	250	Urdorf	Dietikon	Limmattal	10465	2025
+ZH	251	Weiningen (ZH)	Dietikon	Limmattal	5190	2025
+ZH	261	Zürich	Zürich	Stadt Zürich	439039	2025
+ZH	291	Andelfingen	Andelfingen	Weinland	3702	2025
+ZH	292	Stammheim	Andelfingen	Weinland	2967	2025
+ZH	293	Wädenswil	Horgen	Zimmerberg	25956	2025
+ZH	294	Elgg	Winterthur	Winterthur und Umgebung	5226	2025
+ZH	295	Horgen	Horgen	Zimmerberg	24572	2025
+ZH	296	Illnau-Effretikon	Pfäffikon	Winterthur und Umgebung	17923	2025
+ZH	297	Bauma	Pfäffikon	Zürcher Oberland	5090	2025
+ZH	298	Wiesendangen	Winterthur	Winterthur und Umgebung	6825	2025
+TI	5048	Acquarossa	Blenio	Tre Valli	1796	2024
+TI	5141	Agno	Lugano	Luganese	4554	2024
+TI	5061	Airolo	Leventina	Tre Valli	1452	2024
+TI	5237	Alto Malcantone	Lugano	Luganese	1390	2024
+TI	5143	Aranno	Lugano	Luganese	351	2024
+TI	5001	Arbedo-Castione	Bellinzona	Bellinzonese	5160	2024
+TI	5144	Arogno	Lugano	Mendrisiotto	938	2024
+TI	5091	Ascona	Locarno	Locarnese e Vallemaggia	5322	2024
+TI	5146	Astano	Lugano	Luganese	313	2024
+TI	5324	Avegno Gordevio	Vallemaggia	Locarnese e Vallemaggia	1534	2024
+TI	5242	Balerna	Mendrisio	Mendrisiotto	3356	2024
+TI	5148	Bedano	Lugano	Luganese	1510	2024
+TI	5149	Bedigliora	Lugano	Luganese	619	2024
+TI	5063	Bedretto	Leventina	Tre Valli	108	2024
+TI	5002	Bellinzona	Bellinzona	Bellinzonese	45305	2024
+TI	5281	Biasca	Riviera	Tre Valli	6201	2024
+TI	5151	Bioggio	Lugano	Luganese	2801	2024
+TI	5154	Bissone	Lugano	Mendrisiotto	930	2024
+TI	5049	Blenio	Blenio	Tre Valli	1747	2024
+TI	5064	Bodio	Leventina	Tre Valli	961	2024
+TI	5304	Bosco/Gurin	Vallemaggia	Locarnese e Vallemaggia	47	2024
+TI	5269	Breggia	Mendrisio	Mendrisiotto	1889	2024
+TI	5096	Brione sopra Minusio	Locarno	Locarnese e Vallemaggia	436	2024
+TI	5097	Brissago	Locarno	Locarnese e Vallemaggia	1619	2024
+TI	5160	Brusino Arsizio	Lugano	Mendrisiotto	474	2024
+TI	5161	Cademario	Lugano	Luganese	790	2024
+TI	5162	Cadempino	Lugano	Luganese	1585	2024
+TI	5003	Cadenazzo	Bellinzona	Bellinzonese	3132	2024
+TI	5307	Campo (Vallemaggia)	Vallemaggia	Locarnese e Vallemaggia	49	2024
+TI	5167	Canobbio	Lugano	Luganese	2404	2024
+TI	5226	Capriasca	Lugano	Luganese	6717	2024
+TI	5171	Caslano	Lugano	Luganese	4400	2024
+TI	5249	Castel San Pietro	Mendrisio	Mendrisiotto	2262	2024
+TI	5397	Centovalli	Locarno	Locarnese e Vallemaggia	1070	2024
+TI	5309	Cerentino	Vallemaggia	Locarnese e Vallemaggia	37	2024
+TI	5310	Cevio	Vallemaggia	Locarnese e Vallemaggia	1111	2024
+TI	5250	Chiasso	Mendrisio	Mendrisiotto	7564	2024
+TI	5251	Coldrerio	Mendrisio	Mendrisiotto	2834	2024
+TI	5236	Collina d'Oro	Lugano	Luganese	4903	2024
+TI	5176	Comano	Lugano	Luganese	2186	2024
+TI	5138	Cugnasco-Gerra	Locarno	Locarnese e Vallemaggia	2858	2024
+TI	5180	Cureglia	Lugano	Luganese	1483	2024
+TI	5181	Curio	Lugano	Luganese	587	2024
+TI	5071	Dalpe	Leventina	Tre Valli	185	2024
+TI	5072	Faido	Leventina	Tre Valli	2705	2024
+TI	5398	Gambarogno	Locarno	Locarnese e Vallemaggia	5024	2024
+TI	5073	Giornico	Leventina	Tre Valli	801	2024
+TI	5108	Gordola	Locarno	Locarnese e Vallemaggia	4831	2024
+TI	5186	Grancia	Lugano	Luganese	468	2024
+TI	5187	Gravesano	Lugano	Luganese	1398	2024
+TI	5009	Isone	Bellinzona	Luganese	404	2024
+TI	5189	Lamone	Lugano	Luganese	1757	2024
+TI	5112	Lavertezzo	Locarno	Locarnese e Vallemaggia	1253	2024
+TI	5323	Lavizzara	Vallemaggia	Locarnese e Vallemaggia	498	2024
+TI	5315	Linescio	Vallemaggia	Locarnese e Vallemaggia	41	2024
+TI	5113	Locarno	Locarno	Locarnese e Vallemaggia	16374	2024
+TI	5115	Losone	Locarno	Locarnese e Vallemaggia	6727	2024
+TI	5192	Lugano	Lugano	Luganese	63629	2024
+TI	5010	Lumino	Bellinzona	Bellinzonese	1684	2024
+TI	5317	Maggia	Vallemaggia	Locarnese e Vallemaggia	2674	2024
+TI	5193	Magliaso	Lugano	Luganese	1622	2024
+TI	5194	Manno	Lugano	Luganese	1373	2024
+TI	5196	Massagno	Lugano	Luganese	6799	2024
+TI	5198	Melide	Lugano	Luganese	1785	2024
+TI	5254	Mendrisio	Mendrisio	Mendrisiotto	15085	2024
+TI	5117	Mergoscia	Locarno	Locarnese e Vallemaggia	201	2024
+TI	5199	Mezzovico-Vira	Lugano	Luganese	1389	2024
+TI	5200	Miglieglia	Lugano	Luganese	293	2024
+TI	5118	Minusio	Locarno	Locarnese e Vallemaggia	7321	2024
+TI	5238	Monteceneri	Lugano	Luganese	4729	2024
+TI	5257	Morbio Inferiore	Mendrisio	Mendrisiotto	4412	2024
+TI	5203	Morcote	Lugano	Luganese	713	2024
+TI	5120	Muralto	Locarno	Locarnese e Vallemaggia	2572	2024
+TI	5205	Muzzano	Lugano	Luganese	805	2024
+TI	5206	Neggio	Lugano	Luganese	328	2024
+TI	5207	Novaggio	Lugano	Luganese	850	2024
+TI	5260	Novazzano	Mendrisio	Mendrisiotto	2340	2024
+TI	5136	Onsernone	Locarno	Locarnese e Vallemaggia	663	2024
+TI	5208	Origlio	Lugano	Luganese	1526	2024
+TI	5121	Orselina	Locarno	Locarnese e Vallemaggia	687	2024
+TI	5210	Paradiso	Lugano	Luganese	4853	2024
+TI	5076	Personico	Leventina	Tre Valli	317	2024
+TI	5077	Pollegio	Leventina	Tre Valli	920	2024
+TI	5212	Ponte Capriasca	Lugano	Luganese	1958	2024
+TI	5214	Porza	Lugano	Luganese	1717	2024
+TI	5078	Prato (Leventina)	Leventina	Tre Valli	376	2024
+TI	5216	Pura	Lugano	Luganese	1355	2024
+TI	5079	Quinto	Leventina	Tre Valli	926	2024
+TI	5263	Riva San Vitale	Mendrisio	Mendrisiotto	2695	2024
+TI	5287	Riviera	Riviera	Tre Valli	4269	2024
+TI	5125	Ronco sopra Ascona	Locarno	Locarnese e Vallemaggia	522	2024
+TI	5017	Sant'Antonino	Bellinzona	Bellinzonese	2671	2024
+TI	5221	Savosa	Lugano	Luganese	2276	2024
+TI	5050	Serravalle	Blenio	Tre Valli	2070	2024
+TI	5225	Sorengo	Lugano	Luganese	2183	2024
+TI	5266	Stabio	Mendrisio	Mendrisiotto	4522	2024
+TI	5131	Tenero-Contra	Locarno	Locarnese e Vallemaggia	3393	2024
+TI	5396	Terre di Pedemonte	Locarno	Locarnese e Vallemaggia	2685	2024
+TI	5227	Torricella-Taverne	Lugano	Luganese	3087	2024
+TI	5239	Tresa	Lugano	Luganese	3126	2024
+TI	5268	Vacallo	Mendrisio	Mendrisiotto	3491	2024
+TI	5240	Val Mara	Lugano	Mendrisiotto	3005	2024
+TI	5230	Vernate	Lugano	Luganese	613	2024
+TI	5399	Verzasca	Locarno	Locarnese e Vallemaggia	776	2024
+TI	5231	Vezia	Lugano	Luganese	1958	2024
+TI	5233	Vico Morcote	Lugano	Luganese	408	2024
+BE	301	Aarberg	Seeland	Seeland	4613	2024
+BE	321	Aarwangen	Oberaargau	Oberaargau	4750	2024
+BE	561	Adelboden	Frutigen-Niedersimmental	Frutigen-Niedersimmental	3468	2024
+BE	401	Aefligen	Emmental	Emmental	1144	2024
+BE	731	Aegerten	Biel/Bienne	Biel/Bienne	2432	2024
+BE	562	Aeschi bei Spiez	Frutigen-Niedersimmental	Frutigen-Niedersimmental	2303	2024
+BE	951	Affoltern im Emmental	Emmental	Emmental	1213	2024
+BE	402	Alchenstorf	Emmental	Emmental	636	2024
+BE	630	Allmendingen	Bern-Mittelland	Bern-Mittelland	545	2024
+BE	921	Amsoldingen	Thun	Thun	840	2024
+BE	381	Arch	Seeland	Seeland	1728	2024
+BE	602	Arni (BE)	Bern-Mittelland	Bern-Mittelland	978	2024
+BE	971	Attiswil	Oberaargau	Oberaargau	1538	2024
+BE	322	Auswil	Oberaargau	Oberaargau	469	2024
+BE	323	Bannwil	Oberaargau	Oberaargau	671	2024
+BE	302	Bargen (BE)	Seeland	Seeland	1073	2024
+BE	571	Beatenberg	Interlaken-Oberhasli	Interlaken-Oberhasli	1170	2024
+BE	732	Bellmund	Biel/Bienne	Biel/Bienne	1752	2024
+BE	861	Belp	Bern-Mittelland	Bern-Mittelland	11583	2024
+BE	681	Belprahon	Jura bernois	Jura bernois	262	2024
+BE	972	Berken	Oberaargau	Oberaargau	49	2024
+BE	351	Bern	Bern-Mittelland	Bern-Mittelland	135577	2024
+BE	973	Bettenhausen	Oberaargau	Oberaargau	702	2024
+BE	371	Biel/Bienne	Biel/Bienne	Biel/Bienne	55751	2024
+BE	603	Biglen	Bern-Mittelland	Bern-Mittelland	1852	2024
+BE	324	Bleienbach	Oberaargau	Oberaargau	779	2024
+BE	922	Blumenstein	Thun	Thun	1270	2024
+BE	352	Bolligen	Bern-Mittelland	Bern-Mittelland	6288	2024
+BE	791	Boltigen	Obersimmental-Saanen	Obersimmental-Saanen	1281	2024
+BE	605	Bowil	Bern-Mittelland	Bern-Mittelland	1317	2024
+BE	353	Bremgarten bei Bern	Bern-Mittelland	Bern-Mittelland	4419	2024
+BE	606	Brenzikofen	Bern-Mittelland	Bern-Mittelland	532	2024
+BE	573	Brienz (BE)	Interlaken-Oberhasli	Interlaken-Oberhasli	3307	2024
+BE	574	Brienzwiler	Interlaken-Oberhasli	Interlaken-Oberhasli	523	2024
+BE	733	Brügg	Biel/Bienne	Biel/Bienne	4545	2024
+BE	491	Brüttelen	Seeland	Seeland	654	2024
+BE	923	Buchholterberg	Thun	Thun	1547	2024
+BE	404	Burgdorf	Emmental	Emmental	17229	2024
+BE	863	Burgistein	Thun	Thun	1077	2024
+BE	325	Busswil bei Melchnau	Oberaargau	Oberaargau	172	2024
+BE	403	Bäriswil	Bern-Mittelland	Bern-Mittelland	1109	2024
+BE	533	Bätterkinden	Emmental	Emmental	3383	2024
+BE	572	Bönigen	Interlaken-Oberhasli	Interlaken-Oberhasli	2716	2024
+BE	382	Büetigen	Seeland	Seeland	931	2024
+BE	734	Bühl	Seeland	Seeland	486	2024
+BE	383	Büren an der Aare	Seeland	Seeland	3726	2024
+BE	683	Champoz	Jura bernois	Jura bernois	158	2024
+BE	687	Corcelles (BE)	Jura bernois	Jura bernois	186	2024
+BE	431	Corgémont	Jura bernois	Jura bernois	1824	2024
+BE	432	Cormoret	Jura bernois	Jura bernois	503	2024
+BE	433	Cortébert	Jura bernois	Jura bernois	668	2024
+BE	690	Court	Jura bernois	Jura bernois	1370	2024
+BE	434	Courtelary	Jura bernois	Jura bernois	1459	2024
+BE	691	Crémines	Jura bernois	Jura bernois	543	2024
+BE	535	Deisswil bei Münchenbuchsee	Bern-Mittelland	Bern-Mittelland	85	2024
+BE	762	Diemtigen	Frutigen-Niedersimmental	Frutigen-Niedersimmental	2310	2024
+BE	385	Diessbach bei Büren	Seeland	Seeland	1043	2024
+BE	386	Dotzigen	Seeland	Seeland	1591	2024
+BE	575	Därligen	Interlaken-Oberhasli	Interlaken-Oberhasli	416	2024
+BE	761	Därstetten	Frutigen-Niedersimmental	Frutigen-Niedersimmental	854	2024
+BE	952	Dürrenroth	Emmental	Emmental	1081	2024
+BE	901	Eggiwil	Emmental	Emmental	2426	2024
+BE	735	Epsach	Seeland	Seeland	362	2024
+BE	953	Eriswil	Oberaargau	Oberaargau	1334	2024
+BE	924	Eriz	Thun	Thun	475	2024
+BE	492	Erlach	Seeland	Seeland	1414	2024
+BE	763	Erlenbach im Simmental	Frutigen-Niedersimmental	Frutigen-Niedersimmental	1731	2024
+BE	405	Ersigen	Emmental	Emmental	2048	2024
+BE	692	Eschert	Jura bernois	Jura bernois	388	2024
+BE	372	Evilard	Biel/Bienne	Biel/Bienne	2702	2024
+BE	925	Fahrni	Thun	Thun	798	2024
+BE	975	Farnern	Oberaargau	Oberaargau	225	2024
+BE	662	Ferenbalm	Bern-Mittelland	Bern-Mittelland	1262	2024
+BE	493	Finsterhennen	Seeland	Seeland	578	2024
+BE	948	Forst-Längenbühl	Thun	Thun	775	2024
+BE	538	Fraubrunnen	Bern-Mittelland	Bern-Mittelland	5489	2024
+BE	663	Frauenkappelen	Bern-Mittelland	Bern-Mittelland	1468	2024
+BE	607	Freimettigen	Bern-Mittelland	Bern-Mittelland	457	2024
+BE	563	Frutigen	Frutigen-Niedersimmental	Frutigen-Niedersimmental	6974	2024
+BE	494	Gals	Seeland	Seeland	855	2024
+BE	495	Gampelen	Seeland	Seeland	1016	2024
+BE	866	Gerzensee	Bern-Mittelland	Bern-Mittelland	1303	2024
+BE	326	Gondiswil	Oberaargau	Oberaargau	727	2024
+BE	976	Graben	Oberaargau	Oberaargau	335	2024
+BE	694	Grandval	Jura bernois	Jura bernois	387	2024
+BE	576	Grindelwald	Interlaken-Oberhasli	Interlaken-Oberhasli	4105	2024
+BE	303	Grossaffoltern	Seeland	Seeland	3072	2024
+BE	608	Grosshöchstetten	Bern-Mittelland	Bern-Mittelland	4059	2024
+BE	841	Gsteig	Obersimmental-Saanen	Obersimmental-Saanen	1046	2024
+BE	577	Gsteigwiler	Interlaken-Oberhasli	Interlaken-Oberhasli	443	2024
+BE	852	Guggisberg	Bern-Mittelland	Bern-Mittelland	1487	2024
+BE	665	Gurbrü	Bern-Mittelland	Bern-Mittelland	271	2024
+BE	867	Gurzelen	Thun	Thun	879	2024
+BE	782	Guttannen	Interlaken-Oberhasli	Interlaken-Oberhasli	286	2024
+BE	578	Gündlischwand	Interlaken-Oberhasli	Interlaken-Oberhasli	350	2024
+BE	579	Habkern	Interlaken-Oberhasli	Interlaken-Oberhasli	629	2024
+BE	736	Hagneck	Seeland	Seeland	428	2024
+BE	406	Hasle bei Burgdorf	Emmental	Emmental	3342	2024
+BE	783	Hasliberg	Interlaken-Oberhasli	Interlaken-Oberhasli	1165	2024
+BE	927	Heiligenschwendi	Thun	Thun	724	2024
+BE	928	Heimberg	Thun	Thun	7001	2024
+BE	977	Heimenhausen	Oberaargau	Oberaargau	1204	2024
+BE	407	Heimiswil	Emmental	Emmental	1642	2024
+BE	408	Hellsau	Emmental	Emmental	210	2024
+BE	610	Herbligen	Bern-Mittelland	Bern-Mittelland	629	2024
+BE	737	Hermrigen	Seeland	Seeland	322	2024
+BE	979	Herzogenbuchsee	Oberaargau	Oberaargau	7386	2024
+BE	929	Hilterfingen	Thun	Thun	4101	2024
+BE	409	Hindelbank	Emmental	Emmental	2797	2024
+BE	580	Hofstetten bei Brienz	Interlaken-Oberhasli	Interlaken-Oberhasli	538	2024
+BE	931	Homberg	Thun	Thun	500	2024
+BE	932	Horrenbach-Buchen	Thun	Thun	230	2024
+BE	954	Huttwil	Oberaargau	Oberaargau	5114	2024
+BE	609	Häutligen	Bern-Mittelland	Bern-Mittelland	264	2024
+BE	410	Höchstetten	Emmental	Emmental	258	2024
+BE	541	Iffwil	Bern-Mittelland	Bern-Mittelland	446	2024
+BE	980	Inkwil	Oberaargau	Oberaargau	668	2024
+BE	784	Innertkirchen	Interlaken-Oberhasli	Interlaken-Oberhasli	1099	2024
+BE	496	Ins	Seeland	Seeland	3840	2024
+BE	581	Interlaken	Interlaken-Oberhasli	Interlaken-Oberhasli	5941	2024
+BE	739	Ipsach	Biel/Bienne	Biel/Bienne	3886	2024
+BE	582	Iseltwald	Interlaken-Oberhasli	Interlaken-Oberhasli	411	2024
+BE	362	Ittigen	Bern-Mittelland	Bern-Mittelland	11426	2024
+BE	868	Jaberg	Bern-Mittelland	Bern-Mittelland	306	2024
+BE	540	Jegenstorf	Bern-Mittelland	Bern-Mittelland	5783	2024
+BE	738	Jens	Seeland	Seeland	668	2024
+BE	304	Kallnach	Seeland	Seeland	2178	2024
+BE	564	Kandergrund	Frutigen-Niedersimmental	Frutigen-Niedersimmental	817	2024
+BE	565	Kandersteg	Frutigen-Niedersimmental	Frutigen-Niedersimmental	1321	2024
+BE	305	Kappelen	Seeland	Seeland	1403	2024
+BE	869	Kaufdorf	Bern-Mittelland	Bern-Mittelland	1115	2024
+BE	870	Kehrsatz	Bern-Mittelland	Bern-Mittelland	4520	2024
+BE	411	Kernenried	Emmental	Emmental	539	2024
+BE	611	Kiesen	Bern-Mittelland	Bern-Mittelland	994	2024
+BE	412	Kirchberg (BE)	Emmental	Emmental	5946	2024
+BE	872	Kirchdorf (BE)	Bern-Mittelland	Bern-Mittelland	1840	2024
+BE	354	Kirchlindach	Bern-Mittelland	Bern-Mittelland	3316	2024
+BE	612	Konolfingen	Bern-Mittelland	Bern-Mittelland	5500	2024
+BE	413	Koppigen	Emmental	Emmental	2246	2024
+BE	566	Krattigen	Frutigen-Niedersimmental	Frutigen-Niedersimmental	1138	2024
+BE	414	Krauchthal	Emmental	Emmental	2400	2024
+BE	666	Kriechenwil	Bern-Mittelland	Bern-Mittelland	434	2024
+BE	355	Köniz	Bern-Mittelland	Bern-Mittelland	42601	2024
+BE	435	La Ferrière	Jura bernois	Jura bernois	548	2024
+BE	723	La Neuveville	Jura bernois	Jura bernois	3834	2024
+BE	613	Landiswil	Bern-Mittelland	Bern-Mittelland	625	2024
+BE	329	Langenthal	Oberaargau	Oberaargau	15687	2024
+BE	902	Langnau im Emmental	Emmental	Emmental	9475	2024
+BE	842	Lauenen	Obersimmental-Saanen	Obersimmental-Saanen	872	2024
+BE	667	Laupen	Bern-Mittelland	Bern-Mittelland	3298	2024
+BE	903	Lauperswil	Emmental	Emmental	2702	2024
+BE	584	Lauterbrunnen	Interlaken-Oberhasli	Interlaken-Oberhasli	2599	2024
+BE	585	Leissigen	Interlaken-Oberhasli	Interlaken-Oberhasli	1207	2024
+BE	387	Lengnau (BE)	Biel/Bienne	Biel/Bienne	5740	2024
+BE	792	Lenk	Obersimmental-Saanen	Obersimmental-Saanen	2317	2024
+BE	388	Leuzigen	Seeland	Seeland	1362	2024
+BE	740	Ligerz	Biel/Bienne	Biel/Bienne	524	2024
+BE	614	Linden	Bern-Mittelland	Bern-Mittelland	1265	2024
+BE	331	Lotzwil	Oberaargau	Oberaargau	2711	2024
+BE	696	Loveresse	Jura bernois	Jura bernois	355	2024
+BE	306	Lyss	Seeland	Seeland	16439	2024
+BE	415	Lyssach	Emmental	Emmental	1461	2024
+BE	497	Lüscherz	Seeland	Seeland	581	2024
+BE	586	Lütschental	Interlaken-Oberhasli	Interlaken-Oberhasli	239	2024
+BE	955	Lützelflüh	Emmental	Emmental	4346	2024
+BE	332	Madiswil	Oberaargau	Oberaargau	3289	2024
+BE	587	Matten bei Interlaken	Interlaken-Oberhasli	Interlaken-Oberhasli	4140	2024
+BE	543	Mattstetten	Bern-Mittelland	Bern-Mittelland	583	2024
+BE	389	Meienried	Seeland	Seeland	58	2024
+BE	307	Meikirch	Bern-Mittelland	Bern-Mittelland	2597	2024
+BE	390	Meinisberg	Biel/Bienne	Biel/Bienne	1460	2024
+BE	785	Meiringen	Interlaken-Oberhasli	Interlaken-Oberhasli	4785	2024
+BE	333	Melchnau	Oberaargau	Oberaargau	1458	2024
+BE	741	Merzligen	Seeland	Seeland	404	2024
+BE	615	Mirchel	Bern-Mittelland	Bern-Mittelland	569	2024
+BE	437	Mont-Tramelan	Jura bernois	Jura bernois	111	2024
+BE	544	Moosseedorf	Bern-Mittelland	Bern-Mittelland	4098	2024
+BE	700	Moutier	Jura bernois	Jura bernois	7302	2024
+BE	356	Muri bei Bern	Bern-Mittelland	Bern-Mittelland	13094	2024
+BE	742	Mörigen	Biel/Bienne	Biel/Bienne	890	2024
+BE	668	Mühleberg	Bern-Mittelland	Bern-Mittelland	3027	2024
+BE	546	Münchenbuchsee	Bern-Mittelland	Bern-Mittelland	10556	2024
+BE	669	Münchenwiler	Bern-Mittelland	Bern-Mittelland	581	2024
+BE	616	Münsingen	Bern-Mittelland	Bern-Mittelland	13045	2024
+BE	498	Müntschemier	Seeland	Seeland	1658	2024
+BE	670	Neuenegg	Bern-Mittelland	Bern-Mittelland	5759	2024
+BE	743	Nidau	Biel/Bienne	Biel/Bienne	6938	2024
+BE	981	Niederbipp	Oberaargau	Oberaargau	5596	2024
+BE	617	Niederhünigen	Bern-Mittelland	Bern-Mittelland	712	2024
+BE	877	Niedermuhlern	Bern-Mittelland	Bern-Mittelland	503	2024
+BE	588	Niederried bei Interlaken	Interlaken-Oberhasli	Interlaken-Oberhasli	376	2024
+BE	982	Niederönz	Oberaargau	Oberaargau	1782	2024
+BE	724	Nods	Jura bernois	Jura bernois	767	2024
+BE	357	Oberbalm	Bern-Mittelland	Bern-Mittelland	847	2024
+BE	983	Oberbipp	Oberaargau	Oberaargau	1882	2024
+BE	418	Oberburg	Emmental	Emmental	2910	2024
+BE	619	Oberdiessbach	Bern-Mittelland	Bern-Mittelland	3684	2024
+BE	934	Oberhofen am Thunersee	Thun	Thun	2472	2024
+BE	629	Oberhünigen	Bern-Mittelland	Bern-Mittelland	326	2024
+BE	935	Oberlangenegg	Thun	Thun	475	2024
+BE	589	Oberried am Brienzersee	Interlaken-Oberhasli	Interlaken-Oberhasli	485	2024
+BE	620	Oberthal	Bern-Mittelland	Bern-Mittelland	716	2024
+BE	391	Oberwil bei Büren	Seeland	Seeland	910	2024
+BE	766	Oberwil im Simmental	Frutigen-Niedersimmental	Frutigen-Niedersimmental	845	2024
+BE	985	Ochlenberg	Oberaargau	Oberaargau	528	2024
+BE	335	Oeschenbach	Oberaargau	Oberaargau	226	2024
+BE	622	Oppligen	Bern-Mittelland	Bern-Mittelland	659	2024
+BE	744	Orpund	Biel/Bienne	Biel/Bienne	3294	2024
+BE	438	Orvin	Jura bernois	Jura bernois	1270	2024
+BE	363	Ostermundigen	Bern-Mittelland	Bern-Mittelland	17798	2024
+BE	701	Perrefitte	Jura bernois	Jura bernois	481	2024
+BE	716	Petit-Val	Jura bernois	Jura bernois	400	2024
+BE	392	Pieterlen	Biel/Bienne	Biel/Bienne	5256	2024
+BE	726	Plateau de Diesse	Jura bernois	Jura bernois	2152	2024
+BE	936	Pohlern	Thun	Thun	244	2024
+BE	745	Port	Biel/Bienne	Biel/Bienne	3913	2024
+BE	450	Péry-La Heutte	Jura bernois	Jura bernois	1964	2024
+BE	309	Radelfingen	Seeland	Seeland	1280	2024
+BE	310	Rapperswil (BE)	Seeland	Seeland	2730	2024
+BE	715	Rebévelier	Jura bernois	Jura bernois	34	2024
+BE	703	Reconvilier	Jura bernois	Jura bernois	2456	2024
+BE	567	Reichenbach im Kandertal	Frutigen-Niedersimmental	Frutigen-Niedersimmental	3777	2024
+BE	336	Reisiswil	Oberaargau	Oberaargau	172	2024
+BE	441	Renan (BE)	Jura bernois	Jura bernois	950	2024
+BE	767	Reutigen	Thun	Thun	1384	2024
+BE	879	Riggisberg	Bern-Mittelland	Bern-Mittelland	3070	2024
+BE	590	Ringgenberg (BE)	Interlaken-Oberhasli	Interlaken-Oberhasli	2573	2024
+BE	704	Roches (BE)	Jura bernois	Jura bernois	192	2024
+BE	337	Roggwil (BE)	Oberaargau	Oberaargau	4389	2024
+BE	338	Rohrbach	Oberaargau	Oberaargau	1569	2024
+BE	339	Rohrbachgraben	Oberaargau	Oberaargau	377	2024
+BE	442	Romont (BE)	Jura bernois	Jura bernois	232	2024
+BE	623	Rubigen	Bern-Mittelland	Bern-Mittelland	2899	2024
+BE	421	Rumendingen	Emmental	Emmental	86	2024
+BE	987	Rumisberg	Oberaargau	Oberaargau	495	2024
+BE	904	Röthenbach im Emmental	Emmental	Emmental	1195	2024
+BE	905	Rüderswil	Emmental	Emmental	2420	2024
+BE	420	Rüdtligen-Alchenflüh	Emmental	Emmental	2442	2024
+BE	880	Rüeggisberg	Bern-Mittelland	Bern-Mittelland	1754	2024
+BE	956	Rüegsau	Emmental	Emmental	3274	2024
+BE	853	Rüschegg	Bern-Mittelland	Bern-Mittelland	1745	2024
+BE	393	Rüti bei Büren	Seeland	Seeland	874	2024
+BE	422	Rüti bei Lyssach	Emmental	Emmental	164	2024
+BE	340	Rütschelen	Oberaargau	Oberaargau	581	2024
+BE	843	Saanen	Obersimmental-Saanen	Obersimmental-Saanen	7429	2024
+BE	746	Safnern	Biel/Bienne	Biel/Bienne	2038	2024
+BE	706	Saicourt	Jura bernois	Jura bernois	613	2024
+BE	443	Saint-Imier	Jura bernois	Jura bernois	5118	2024
+BE	449	Sauge	Jura bernois	Jura bernois	821	2024
+BE	707	Saules (BE)	Jura bernois	Jura bernois	150	2024
+BE	591	Saxeten	Interlaken-Oberhasli	Interlaken-Oberhasli	98	2024
+BE	906	Schangnau	Emmental	Emmental	919	2024
+BE	786	Schattenhalb	Interlaken-Oberhasli	Interlaken-Oberhasli	586	2024
+BE	708	Schelten	Jura bernois	Jura bernois	33	2024
+BE	747	Scheuren	Biel/Bienne	Biel/Bienne	539	2024
+BE	748	Schwadernau	Biel/Bienne	Biel/Bienne	682	2024
+BE	592	Schwanden bei Brienz	Interlaken-Oberhasli	Interlaken-Oberhasli	662	2024
+BE	855	Schwarzenburg	Bern-Mittelland	Bern-Mittelland	6774	2024
+BE	341	Schwarzhäusern	Oberaargau	Oberaargau	520	2024
+BE	311	Schüpfen	Seeland	Seeland	3808	2024
+BE	988	Seeberg	Oberaargau	Oberaargau	1616	2024
+BE	312	Seedorf (BE)	Seeland	Seeland	3205	2024
+BE	709	Seehof	Jura bernois	Jura bernois	62	2024
+BE	883	Seftigen	Thun	Thun	2164	2024
+BE	907	Signau	Emmental	Emmental	2692	2024
+BE	938	Sigriswil	Thun	Thun	4875	2024
+BE	499	Siselen	Seeland	Seeland	633	2024
+BE	444	Sonceboz-Sombeval	Jura bernois	Jura bernois	1913	2024
+BE	445	Sonvilier	Jura bernois	Jura bernois	1213	2024
+BE	711	Sorvilier	Jura bernois	Jura bernois	299	2024
+BE	768	Spiez	Frutigen-Niedersimmental	Frutigen-Niedersimmental	13066	2024
+BE	793	St. Stephan	Obersimmental-Saanen	Obersimmental-Saanen	1333	2024
+BE	939	Steffisburg	Thun	Thun	16330	2024
+BE	358	Stettlen	Bern-Mittelland	Bern-Mittelland	3355	2024
+BE	770	Stocken-Höfen	Thun	Thun	1019	2024
+BE	749	Studen (BE)	Seeland	Seeland	3578	2024
+BE	957	Sumiswald	Emmental	Emmental	5080	2024
+BE	750	Sutz-Lattrigen	Biel/Bienne	Biel/Bienne	1396	2024
+BE	713	Tavannes	Jura bernois	Jura bernois	3442	2024
+BE	940	Teuffenthal (BE)	Thun	Thun	157	2024
+BE	941	Thierachern	Thun	Thun	2531	2024
+BE	942	Thun	Thun	Thun	43646	2024
+BE	342	Thunstetten	Oberaargau	Oberaargau	3555	2024
+BE	889	Thurnen	Bern-Mittelland	Bern-Mittelland	2069	2024
+BE	989	Thörigen	Oberaargau	Oberaargau	1187	2024
+BE	884	Toffen	Bern-Mittelland	Bern-Mittelland	2626	2024
+BE	958	Trachselwald	Emmental	Emmental	914	2024
+BE	446	Tramelan	Jura bernois	Jura bernois	4586	2024
+BE	500	Treiten	Seeland	Seeland	444	2024
+BE	908	Trub	Emmental	Emmental	1271	2024
+BE	909	Trubschachen	Emmental	Emmental	1495	2024
+BE	501	Tschugg	Seeland	Seeland	499	2024
+BE	756	Twann-Tüscherz	Biel/Bienne	Biel/Bienne	1194	2024
+BE	751	Täuffelen	Seeland	Seeland	3114	2024
+BE	943	Uebeschi	Thun	Thun	707	2024
+BE	944	Uetendorf	Thun	Thun	6034	2024
+BE	945	Unterlangenegg	Thun	Thun	1066	2024
+BE	593	Unterseen	Interlaken-Oberhasli	Interlaken-Oberhasli	5681	2024
+BE	344	Ursenbach	Oberaargau	Oberaargau	899	2024
+BE	551	Urtenen-Schönbühl	Bern-Mittelland	Bern-Mittelland	6446	2024
+BE	885	Uttigen	Thun	Thun	2138	2024
+BE	552	Utzenstorf	Emmental	Emmental	4532	2024
+BE	717	Valbirse	Jura bernois	Jura bernois	4005	2024
+BE	359	Vechigen	Bern-Mittelland	Bern-Mittelland	5893	2024
+BE	448	Villeret	Jura bernois	Jura bernois	933	2024
+BE	502	Vinelz	Seeland	Seeland	919	2024
+BE	946	Wachseldorn	Thun	Thun	232	2024
+BE	888	Wald (BE)	Bern-Mittelland	Bern-Mittelland	1199	2024
+BE	626	Walkringen	Bern-Mittelland	Bern-Mittelland	1818	2024
+BE	990	Walliswil bei Niederbipp	Oberaargau	Oberaargau	222	2024
+BE	991	Walliswil bei Wangen	Oberaargau	Oberaargau	627	2024
+BE	754	Walperswil	Seeland	Seeland	1053	2024
+BE	959	Walterswil (BE)	Oberaargau	Oberaargau	548	2024
+BE	992	Wangen an der Aare	Oberaargau	Oberaargau	2871	2024
+BE	886	Wattenwil	Thun	Thun	3198	2024
+BE	394	Wengi	Seeland	Seeland	634	2024
+BE	632	Wichtrach	Bern-Mittelland	Bern-Mittelland	4430	2024
+BE	995	Wiedlisbach	Oberaargau	Oberaargau	2617	2024
+BE	553	Wiggiswil	Bern-Mittelland	Bern-Mittelland	98	2024
+BE	594	Wilderswil	Interlaken-Oberhasli	Interlaken-Oberhasli	2777	2024
+BE	554	Wiler bei Utzenstorf	Emmental	Emmental	1029	2024
+BE	671	Wileroltigen	Bern-Mittelland	Bern-Mittelland	373	2024
+BE	423	Willadingen	Emmental	Emmental	193	2024
+BE	769	Wimmis	Frutigen-Niedersimmental	Frutigen-Niedersimmental	2688	2024
+BE	360	Wohlen bei Bern	Bern-Mittelland	Bern-Mittelland	9215	2024
+BE	627	Worb	Bern-Mittelland	Bern-Mittelland	11077	2024
+BE	755	Worben	Seeland	Seeland	2470	2024
+BE	345	Wynau	Oberaargau	Oberaargau	1702	2024
+BE	424	Wynigen	Emmental	Emmental	2092	2024
+BE	960	Wyssachen	Oberaargau	Oberaargau	1128	2024
+BE	556	Zielebach	Emmental	Emmental	328	2024
+BE	361	Zollikofen	Bern-Mittelland	Bern-Mittelland	11348	2024
+BE	557	Zuzwil (BE)	Bern-Mittelland	Bern-Mittelland	546	2024
+BE	794	Zweisimmen	Obersimmental-Saanen	Obersimmental-Saanen	3092	2024
+BE	628	Zäziwil	Bern-Mittelland	Bern-Mittelland	1645	2024

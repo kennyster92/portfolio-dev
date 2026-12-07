@@ -1,0 +1,2223 @@
+bfs	canton	name
+1	ZH	Aeugst am Albis
+2	ZH	Affoltern am Albis
+3	ZH	Bonstetten
+4	ZH	Hausen am Albis
+5	ZH	Hedingen
+6	ZH	Kappel am Albis
+7	ZH	Knonau
+8	ZH	Maschwanden
+9	ZH	Mettmenstetten
+10	ZH	Obfelden
+11	ZH	Ottenbach
+12	ZH	Rifferswil
+13	ZH	Stallikon
+14	ZH	Wettswil am Albis
+21	ZH	Adlikon
+22	ZH	Benken (ZH)
+23	ZH	Berg am Irchel
+24	ZH	Buch am Irchel
+25	ZH	Dachsen
+26	ZH	Dorf
+27	ZH	Feuerthalen
+28	ZH	Flaach
+29	ZH	Flurlingen
+30	ZH	Andelfingen
+31	ZH	Henggart
+32	ZH	Humlikon
+33	ZH	Kleinandelfingen
+34	ZH	Laufen-Uhwiesen
+35	ZH	Marthalen
+36	ZH	Oberstammheim
+37	ZH	Ossingen
+38	ZH	Rheinau
+39	ZH	Thalheim an der Thur
+40	ZH	Trüllikon
+41	ZH	Truttikon
+42	ZH	Unterstammheim
+43	ZH	Volken
+44	ZH	Waltalingen
+51	ZH	Bachenbülach
+52	ZH	Bassersdorf
+53	ZH	Bülach
+54	ZH	Dietlikon
+55	ZH	Eglisau
+56	ZH	Embrach
+57	ZH	Freienstein-Teufen
+58	ZH	Glattfelden
+59	ZH	Hochfelden
+60	ZH	Höri
+61	ZH	Hüntwangen
+62	ZH	Kloten
+63	ZH	Lufingen
+64	ZH	Nürensdorf
+65	ZH	Oberembrach
+66	ZH	Opfikon
+67	ZH	Rafz
+68	ZH	Rorbas
+69	ZH	Wallisellen
+70	ZH	Wasterkingen
+71	ZH	Wil (ZH)
+72	ZH	Winkel
+81	ZH	Bachs
+82	ZH	Boppelsen
+83	ZH	Buchs (ZH)
+84	ZH	Dällikon
+85	ZH	Dänikon
+86	ZH	Dielsdorf
+87	ZH	Hüttikon
+88	ZH	Neerach
+89	ZH	Niederglatt
+90	ZH	Niederhasli
+91	ZH	Niederweningen
+92	ZH	Oberglatt
+93	ZH	Oberweningen
+94	ZH	Otelfingen
+95	ZH	Regensberg
+96	ZH	Regensdorf
+97	ZH	Rümlang
+98	ZH	Schleinikon
+99	ZH	Schöfflisdorf
+100	ZH	Stadel
+101	ZH	Steinmaur
+102	ZH	Weiach
+111	ZH	Bäretswil
+112	ZH	Bubikon
+113	ZH	Dürnten
+114	ZH	Fischenthal
+115	ZH	Gossau (ZH)
+116	ZH	Grüningen
+117	ZH	Hinwil
+118	ZH	Rüti (ZH)
+119	ZH	Seegräben
+120	ZH	Wald (ZH)
+121	ZH	Wetzikon (ZH)
+131	ZH	Adliswil
+134	ZH	Hütten
+135	ZH	Kilchberg (ZH)
+136	ZH	Langnau am Albis
+137	ZH	Oberrieden
+138	ZH	Richterswil
+139	ZH	Rüschlikon
+140	ZH	Schönenberg (ZH)
+141	ZH	Thalwil
+142	ZH	Wädenswil
+151	ZH	Erlenbach (ZH)
+152	ZH	Herrliberg
+153	ZH	Hombrechtikon
+154	ZH	Küsnacht (ZH)
+155	ZH	Männedorf
+156	ZH	Meilen
+157	ZH	Oetwil am See
+158	ZH	Stäfa
+159	ZH	Uetikon am See
+160	ZH	Zumikon
+161	ZH	Zollikon
+172	ZH	Fehraltorf
+173	ZH	Hittnau
+176	ZH	Lindau
+177	ZH	Pfäffikon
+178	ZH	Russikon
+180	ZH	Weisslingen
+181	ZH	Wila
+182	ZH	Wildberg
+191	ZH	Dübendorf
+192	ZH	Egg
+193	ZH	Fällanden
+194	ZH	Greifensee
+195	ZH	Maur
+196	ZH	Mönchaltorf
+197	ZH	Schwerzenbach
+198	ZH	Uster
+199	ZH	Volketswil
+200	ZH	Wangen-Brüttisellen
+211	ZH	Altikon
+213	ZH	Brütten
+214	ZH	Dägerlen
+215	ZH	Dättlikon
+216	ZH	Dinhard
+218	ZH	Ellikon an der Thur
+219	ZH	Elsau
+220	ZH	Hagenbuch
+221	ZH	Hettlingen
+223	ZH	Neftenbach
+224	ZH	Pfungen
+225	ZH	Rickenbach (ZH)
+226	ZH	Schlatt (ZH)
+227	ZH	Seuzach
+228	ZH	Turbenthal
+230	ZH	Winterthur
+231	ZH	Zell (ZH)
+241	ZH	Aesch (ZH)
+242	ZH	Birmensdorf (ZH)
+243	ZH	Dietikon
+244	ZH	Geroldswil
+245	ZH	Oberengstringen
+246	ZH	Oetwil an der Limmat
+247	ZH	Schlieren
+248	ZH	Uitikon
+249	ZH	Unterengstringen
+250	ZH	Urdorf
+251	ZH	Weiningen (ZH)
+261	ZH	Zürich
+294	ZH	Elgg
+295	ZH	Horgen
+296	ZH	Illnau-Effretikon
+297	ZH	Bauma
+298	ZH	Wiesendangen
+301	BE	Aarberg
+302	BE	Bargen (BE)
+303	BE	Grossaffoltern
+304	BE	Kallnach
+305	BE	Kappelen
+306	BE	Lyss
+307	BE	Meikirch
+309	BE	Radelfingen
+310	BE	Rapperswil (BE)
+311	BE	Schüpfen
+312	BE	Seedorf (BE)
+321	BE	Aarwangen
+322	BE	Auswil
+323	BE	Bannwil
+324	BE	Bleienbach
+325	BE	Busswil bei Melchnau
+326	BE	Gondiswil
+329	BE	Langenthal
+331	BE	Lotzwil
+332	BE	Madiswil
+333	BE	Melchnau
+334	BE	Obersteckholz
+335	BE	Oeschenbach
+336	BE	Reisiswil
+337	BE	Roggwil (BE)
+338	BE	Rohrbach
+339	BE	Rohrbachgraben
+340	BE	Rütschelen
+341	BE	Schwarzhäusern
+342	BE	Thunstetten
+344	BE	Ursenbach
+345	BE	Wynau
+351	BE	Bern
+352	BE	Bolligen
+353	BE	Bremgarten bei Bern
+354	BE	Kirchlindach
+355	BE	Köniz
+356	BE	Muri bei Bern
+357	BE	Oberbalm
+358	BE	Stettlen
+359	BE	Vechigen
+360	BE	Wohlen bei Bern
+361	BE	Zollikofen
+362	BE	Ittigen
+363	BE	Ostermundigen
+371	BE	Biel/Bienne
+372	BE	Evilard
+381	BE	Arch
+382	BE	Büetigen
+383	BE	Büren an der Aare
+385	BE	Diessbach bei Büren
+386	BE	Dotzigen
+387	BE	Lengnau (BE)
+388	BE	Leuzigen
+389	BE	Meienried
+390	BE	Meinisberg
+391	BE	Oberwil bei Büren
+392	BE	Pieterlen
+393	BE	Rüti bei Büren
+394	BE	Wengi
+401	BE	Aefligen
+402	BE	Alchenstorf
+403	BE	Bäriswil
+404	BE	Burgdorf
+405	BE	Ersigen
+406	BE	Hasle bei Burgdorf
+407	BE	Heimiswil
+408	BE	Hellsau
+409	BE	Hindelbank
+410	BE	Höchstetten
+411	BE	Kernenried
+412	BE	Kirchberg (BE)
+413	BE	Koppigen
+414	BE	Krauchthal
+415	BE	Lyssach
+416	BE	Mötschwil
+418	BE	Oberburg
+420	BE	Rüdtligen-Alchenflüh
+421	BE	Rumendingen
+422	BE	Rüti bei Lyssach
+423	BE	Willadingen
+424	BE	Wynigen
+431	BE	Corgémont
+432	BE	Cormoret
+433	BE	Cortébert
+434	BE	Courtelary
+435	BE	La Ferrière
+437	BE	Mont-Tramelan
+438	BE	Orvin
+441	BE	Renan (BE)
+442	BE	Romont (BE)
+443	BE	Saint-Imier
+444	BE	Sonceboz-Sombeval
+445	BE	Sonvilier
+446	BE	Tramelan
+448	BE	Villeret
+449	BE	Sauge
+450	BE	Péry-La Heutte
+491	BE	Brüttelen
+492	BE	Erlach
+493	BE	Finsterhennen
+494	BE	Gals
+495	BE	Gampelen
+496	BE	Ins
+497	BE	Lüscherz
+498	BE	Müntschemier
+499	BE	Siselen
+500	BE	Treiten
+501	BE	Tschugg
+502	BE	Vinelz
+533	BE	Bätterkinden
+535	BE	Deisswil bei Münchenbuchsee
+536	BE	Diemerswil
+538	BE	Fraubrunnen
+540	BE	Jegenstorf
+541	BE	Iffwil
+543	BE	Mattstetten
+544	BE	Moosseedorf
+546	BE	Münchenbuchsee
+551	BE	Urtenen-Schönbühl
+552	BE	Utzenstorf
+553	BE	Wiggiswil
+554	BE	Wiler bei Utzenstorf
+556	BE	Zielebach
+557	BE	Zuzwil (BE)
+561	BE	Adelboden
+562	BE	Aeschi bei Spiez
+563	BE	Frutigen
+564	BE	Kandergrund
+565	BE	Kandersteg
+566	BE	Krattigen
+567	BE	Reichenbach im Kandertal
+571	BE	Beatenberg
+572	BE	Bönigen
+573	BE	Brienz (BE)
+574	BE	Brienzwiler
+575	BE	Därligen
+576	BE	Grindelwald
+577	BE	Gsteigwiler
+578	BE	Gündlischwand
+579	BE	Habkern
+580	BE	Hofstetten bei Brienz
+581	BE	Interlaken
+582	BE	Iseltwald
+584	BE	Lauterbrunnen
+585	BE	Leissigen
+586	BE	Lütschental
+587	BE	Matten bei Interlaken
+588	BE	Niederried bei Interlaken
+589	BE	Oberried am Brienzersee
+590	BE	Ringgenberg (BE)
+591	BE	Saxeten
+592	BE	Schwanden bei Brienz
+593	BE	Unterseen
+594	BE	Wilderswil
+602	BE	Arni (BE)
+603	BE	Biglen
+605	BE	Bowil
+606	BE	Brenzikofen
+607	BE	Freimettigen
+608	BE	Grosshöchstetten
+609	BE	Häutligen
+610	BE	Herbligen
+611	BE	Kiesen
+612	BE	Konolfingen
+613	BE	Landiswil
+614	BE	Linden
+615	BE	Mirchel
+616	BE	Münsingen
+617	BE	Niederhünigen
+619	BE	Oberdiessbach
+620	BE	Oberthal
+622	BE	Oppligen
+623	BE	Rubigen
+626	BE	Walkringen
+627	BE	Worb
+628	BE	Zäziwil
+629	BE	Oberhünigen
+630	BE	Allmendingen
+632	BE	Wichtrach
+661	BE	Clavaleyres
+662	BE	Ferenbalm
+663	BE	Frauenkappelen
+664	BE	Golaten
+665	BE	Gurbrü
+666	BE	Kriechenwil
+667	BE	Laupen
+668	BE	Mühleberg
+669	BE	Münchenwiler
+670	BE	Neuenegg
+671	BE	Wileroltigen
+681	BE	Belprahon
+683	BE	Champoz
+687	BE	Corcelles (BE)
+690	BE	Court
+691	BE	Crémines
+692	BE	Eschert
+694	BE	Grandval
+696	BE	Loveresse
+700	BE	Moutier
+701	BE	Perrefitte
+703	BE	Reconvilier
+704	BE	Roches (BE)
+706	BE	Saicourt
+707	BE	Saules (BE)
+708	BE	Schelten
+709	BE	Seehof
+711	BE	Sorvilier
+713	BE	Tavannes
+715	BE	Rebévelier
+716	BE	Petit-Val
+717	BE	Valbirse
+723	BE	La Neuveville
+724	BE	Nods
+726	BE	Plateau de Diesse
+731	BE	Aegerten
+732	BE	Bellmund
+733	BE	Brügg
+734	BE	Bühl
+735	BE	Epsach
+736	BE	Hagneck
+737	BE	Hermrigen
+738	BE	Jens
+739	BE	Ipsach
+740	BE	Ligerz
+741	BE	Merzligen
+742	BE	Mörigen
+743	BE	Nidau
+744	BE	Orpund
+745	BE	Port
+746	BE	Safnern
+747	BE	Scheuren
+748	BE	Schwadernau
+749	BE	Studen (BE)
+750	BE	Sutz-Lattrigen
+751	BE	Täuffelen
+754	BE	Walperswil
+755	BE	Worben
+756	BE	Twann-Tüscherz
+761	BE	Därstetten
+762	BE	Diemtigen
+763	BE	Erlenbach im Simmental
+766	BE	Oberwil im Simmental
+767	BE	Reutigen
+768	BE	Spiez
+769	BE	Wimmis
+770	BE	Stocken-Höfen
+782	BE	Guttannen
+783	BE	Hasliberg
+784	BE	Innertkirchen
+785	BE	Meiringen
+786	BE	Schattenhalb
+791	BE	Boltigen
+792	BE	Lenk
+793	BE	St. Stephan
+794	BE	Zweisimmen
+841	BE	Gsteig
+842	BE	Lauenen
+843	BE	Saanen
+852	BE	Guggisberg
+853	BE	Rüschegg
+855	BE	Schwarzenburg
+861	BE	Belp
+863	BE	Burgistein
+866	BE	Gerzensee
+867	BE	Gurzelen
+868	BE	Jaberg
+869	BE	Kaufdorf
+870	BE	Kehrsatz
+872	BE	Kirchdorf (BE)
+873	BE	Kirchenthurnen
+874	BE	Lohnstorf
+876	BE	Mühlethurnen
+877	BE	Niedermuhlern
+879	BE	Riggisberg
+880	BE	Rüeggisberg
+881	BE	Rümligen
+883	BE	Seftigen
+884	BE	Toffen
+885	BE	Uttigen
+886	BE	Wattenwil
+888	BE	Wald (BE)
+901	BE	Eggiwil
+902	BE	Langnau im Emmental
+903	BE	Lauperswil
+904	BE	Röthenbach im Emmental
+905	BE	Rüderswil
+906	BE	Schangnau
+907	BE	Signau
+908	BE	Trub
+909	BE	Trubschachen
+921	BE	Amsoldingen
+922	BE	Blumenstein
+923	BE	Buchholterberg
+924	BE	Eriz
+925	BE	Fahrni
+927	BE	Heiligenschwendi
+928	BE	Heimberg
+929	BE	Hilterfingen
+931	BE	Homberg
+932	BE	Horrenbach-Buchen
+934	BE	Oberhofen am Thunersee
+935	BE	Oberlangenegg
+936	BE	Pohlern
+937	BE	Schwendibach
+938	BE	Sigriswil
+939	BE	Steffisburg
+940	BE	Teuffenthal (BE)
+941	BE	Thierachern
+942	BE	Thun
+943	BE	Uebeschi
+944	BE	Uetendorf
+945	BE	Unterlangenegg
+946	BE	Wachseldorn
+947	BE	Zwieselberg
+948	BE	Forst-Längenbühl
+951	BE	Affoltern im Emmental
+952	BE	Dürrenroth
+953	BE	Eriswil
+954	BE	Huttwil
+955	BE	Lützelflüh
+956	BE	Rüegsau
+957	BE	Sumiswald
+958	BE	Trachselwald
+959	BE	Walterswil (BE)
+960	BE	Wyssachen
+971	BE	Attiswil
+972	BE	Berken
+973	BE	Bettenhausen
+975	BE	Farnern
+976	BE	Graben
+977	BE	Heimenhausen
+979	BE	Herzogenbuchsee
+980	BE	Inkwil
+981	BE	Niederbipp
+982	BE	Niederönz
+983	BE	Oberbipp
+985	BE	Ochlenberg
+987	BE	Rumisberg
+988	BE	Seeberg
+989	BE	Thörigen
+990	BE	Walliswil bei Niederbipp
+991	BE	Walliswil bei Wangen
+992	BE	Wangen an der Aare
+993	BE	Wangenried
+995	BE	Wiedlisbach
+996	BE	Wolfisberg
+1001	LU	Doppleschwand
+1002	LU	Entlebuch
+1004	LU	Flühli
+1005	LU	Hasle (LU)
+1007	LU	Romoos
+1008	LU	Schüpfheim
+1009	LU	Werthenstein
+1010	LU	Escholzmatt-Marbach
+1021	LU	Aesch (LU)
+1022	LU	Altwis
+1023	LU	Ballwil
+1024	LU	Emmen
+1025	LU	Ermensee
+1026	LU	Eschenbach (LU)
+1030	LU	Hitzkirch
+1031	LU	Hochdorf
+1032	LU	Hohenrain
+1033	LU	Inwil
+1037	LU	Rain
+1039	LU	Römerswil
+1040	LU	Rothenburg
+1041	LU	Schongau
+1051	LU	Adligenswil
+1052	LU	Buchrain
+1053	LU	Dierikon
+1054	LU	Ebikon
+1055	LU	Gisikon
+1056	LU	Greppen
+1057	LU	Honau
+1058	LU	Horw
+1059	LU	Kriens
+1061	LU	Luzern
+1062	LU	Malters
+1063	LU	Meggen
+1064	LU	Meierskappel
+1065	LU	Root
+1066	LU	Schwarzenberg
+1067	LU	Udligenswil
+1068	LU	Vitznau
+1069	LU	Weggis
+1081	LU	Beromünster
+1082	LU	Büron
+1083	LU	Buttisholz
+1084	LU	Eich
+1085	LU	Geuensee
+1086	LU	Grosswangen
+1088	LU	Hildisrieden
+1089	LU	Knutwil
+1091	LU	Mauensee
+1093	LU	Neuenkirch
+1094	LU	Nottwil
+1095	LU	Oberkirch
+1097	LU	Rickenbach (LU)
+1098	LU	Ruswil
+1099	LU	Schenkon
+1100	LU	Schlierbach
+1102	LU	Sempach
+1103	LU	Sursee
+1104	LU	Triengen
+1107	LU	Wolhusen
+1121	LU	Alberswil
+1122	LU	Altbüron
+1123	LU	Altishofen
+1125	LU	Dagmersellen
+1126	LU	Ebersecken
+1127	LU	Egolzwil
+1128	LU	Ettiswil
+1129	LU	Fischbach
+1130	LU	Gettnau
+1131	LU	Grossdietwil
+1132	LU	Hergiswil bei Willisau
+1135	LU	Luthern
+1136	LU	Menznau
+1137	LU	Nebikon
+1139	LU	Pfaffnau
+1140	LU	Reiden
+1142	LU	Roggliswil
+1143	LU	Schötz
+1145	LU	Ufhusen
+1146	LU	Wauwil
+1147	LU	Wikon
+1150	LU	Zell (LU)
+1151	LU	Willisau
+1201	UR	Altdorf (UR)
+1202	UR	Andermatt
+1203	UR	Attinghausen
+1204	UR	Bauen
+1205	UR	Bürglen (UR)
+1206	UR	Erstfeld
+1207	UR	Flüelen
+1208	UR	Göschenen
+1209	UR	Gurtnellen
+1210	UR	Hospental
+1211	UR	Isenthal
+1212	UR	Realp
+1213	UR	Schattdorf
+1214	UR	Seedorf (UR)
+1215	UR	Seelisberg
+1216	UR	Silenen
+1217	UR	Sisikon
+1218	UR	Spiringen
+1219	UR	Unterschächen
+1220	UR	Wassen
+1301	SZ	Einsiedeln
+1311	SZ	Gersau
+1321	SZ	Feusisberg
+1322	SZ	Freienbach
+1323	SZ	Wollerau
+1331	SZ	Küssnacht (SZ)
+1341	SZ	Altendorf
+1342	SZ	Galgenen
+1343	SZ	Innerthal
+1344	SZ	Lachen
+1345	SZ	Reichenburg
+1346	SZ	Schübelbach
+1347	SZ	Tuggen
+1348	SZ	Vorderthal
+1349	SZ	Wangen (SZ)
+1361	SZ	Alpthal
+1362	SZ	Arth
+1363	SZ	Illgau
+1364	SZ	Ingenbohl
+1365	SZ	Lauerz
+1366	SZ	Morschach
+1367	SZ	Muotathal
+1368	SZ	Oberiberg
+1369	SZ	Riemenstalden
+1370	SZ	Rothenthurm
+1371	SZ	Sattel
+1372	SZ	Schwyz
+1373	SZ	Steinen
+1374	SZ	Steinerberg
+1375	SZ	Unteriberg
+1401	OW	Alpnach
+1402	OW	Engelberg
+1403	OW	Giswil
+1404	OW	Kerns
+1405	OW	Lungern
+1406	OW	Sachseln
+1407	OW	Sarnen
+1501	NW	Beckenried
+1502	NW	Buochs
+1503	NW	Dallenwil
+1504	NW	Emmetten
+1505	NW	Ennetbürgen
+1506	NW	Ennetmoos
+1507	NW	Hergiswil (NW)
+1508	NW	Oberdorf (NW)
+1509	NW	Stans
+1510	NW	Stansstad
+1511	NW	Wolfenschiessen
+1630	GL	Glarus Nord
+1631	GL	Glarus Süd
+1632	GL	Glarus
+1701	ZG	Baar
+1702	ZG	Cham
+1703	ZG	Hünenberg
+1704	ZG	Menzingen
+1705	ZG	Neuheim
+1706	ZG	Oberägeri
+1707	ZG	Risch
+1708	ZG	Steinhausen
+1709	ZG	Unterägeri
+1710	ZG	Walchwil
+1711	ZG	Zug
+2008	FR	Châtillon (FR)
+2009	FR	Cheiry
+2011	FR	Cugy (FR)
+2016	FR	Fétigny
+2022	FR	Gletterens
+2025	FR	Lully (FR)
+2027	FR	Ménières
+2029	FR	Montagny (FR)
+2035	FR	Nuvilly
+2038	FR	Prévondavaux
+2041	FR	Saint-Aubin (FR)
+2043	FR	Sévaz
+2044	FR	Surpierre
+2045	FR	Vallon
+2050	FR	Les Montets
+2051	FR	Delley-Portalban
+2053	FR	Belmont-Broye
+2054	FR	Estavayer
+2055	FR	Cheyres-Châbles
+2061	FR	Auboranges
+2063	FR	Billens-Hennens
+2066	FR	Chapelle (Glâne)
+2067	FR	Le Châtelard
+2068	FR	Châtonnaye
+2072	FR	Ecublens (FR)
+2079	FR	Grangettes
+2086	FR	Massonnens
+2087	FR	Mézières (FR)
+2089	FR	Montet (Glâne)
+2096	FR	Romont (FR)
+2097	FR	Rue
+2099	FR	Siviriez
+2102	FR	Ursy
+2111	FR	Villaz-Saint-Pierre
+2113	FR	Vuisternens-devant-Romont
+2114	FR	Villorsonnens
+2115	FR	Torny
+2116	FR	La Folliaz
+2121	FR	Haut-Intyamon
+2122	FR	Pont-en-Ogoz
+2123	FR	Botterens
+2124	FR	Broc
+2125	FR	Bulle
+2128	FR	Châtel-sur-Montsalvens
+2129	FR	Corbières
+2130	FR	Crésuz
+2131	FR	Echarlens
+2134	FR	Grandvillard
+2135	FR	Gruyères
+2137	FR	Hauteville
+2138	FR	Jaun
+2140	FR	Marsens
+2143	FR	Morlon
+2145	FR	Le Pâquier (FR)
+2147	FR	Pont-la-Ville
+2148	FR	Riaz
+2149	FR	La Roche
+2152	FR	Sâles
+2153	FR	Sorens
+2155	FR	Vaulruz
+2160	FR	Vuadens
+2162	FR	Bas-Intyamon
+2163	FR	Val-de-Charmey
+2171	FR	Arconciel
+2173	FR	Autigny
+2174	FR	Avry
+2175	FR	Belfaux
+2177	FR	Chénens
+2183	FR	Corminboeuf
+2185	FR	Corserey
+2186	FR	Cottens (FR)
+2189	FR	Ependes (FR)
+2194	FR	Ferpicloz
+2196	FR	Fribourg
+2197	FR	Givisiez
+2198	FR	Granges-Paccot
+2200	FR	Grolley
+2206	FR	Marly
+2208	FR	Matran
+2211	FR	Neyruz (FR)
+2213	FR	Noréaz
+2216	FR	Pierrafortscha
+2217	FR	Ponthaux
+2220	FR	Le Mouret
+2221	FR	Prez-vers-Noréaz
+2225	FR	Senèdes
+2226	FR	Treyvaux
+2228	FR	Villars-sur-Glâne
+2230	FR	Villarsel-sur-Marly
+2233	FR	Hauterive (FR)
+2234	FR	La Brillaz
+2235	FR	La Sonnaz
+2236	FR	Gibloux
+2250	FR	Courgevaux
+2254	FR	Courtepin
+2257	FR	Cressier (FR)
+2258	FR	Fräschels
+2259	FR	Galmiz
+2260	FR	Gempenach
+2261	FR	Greng
+2262	FR	Gurmels
+2265	FR	Kerzers
+2266	FR	Kleinbösingen
+2271	FR	Meyriez
+2272	FR	Misery-Courtion
+2274	FR	Muntelier
+2275	FR	Murten
+2276	FR	Ried bei Kerzers
+2278	FR	Ulmiz
+2284	FR	Mont-Vully
+2291	FR	Alterswil
+2292	FR	Brünisried
+2293	FR	Düdingen
+2294	FR	Giffers
+2295	FR	Bösingen
+2296	FR	Heitenried
+2299	FR	Plaffeien
+2300	FR	Plasselb
+2301	FR	Rechthalten
+2302	FR	St. Antoni
+2303	FR	St. Silvester
+2304	FR	St. Ursen
+2305	FR	Schmitten (FR)
+2306	FR	Tafers
+2307	FR	Tentlingen
+2308	FR	Ueberstorf
+2309	FR	Wünnewil-Flamatt
+2321	FR	Attalens
+2323	FR	Bossonnens
+2325	FR	Châtel-Saint-Denis
+2328	FR	Granges (Veveyse)
+2333	FR	Remaufens
+2335	FR	Saint-Martin (FR)
+2336	FR	Semsales
+2337	FR	Le Flon
+2338	FR	La Verrerie
+2401	SO	Egerkingen
+2402	SO	Härkingen
+2403	SO	Kestenholz
+2404	SO	Neuendorf
+2405	SO	Niederbuchsiten
+2406	SO	Oberbuchsiten
+2407	SO	Oensingen
+2408	SO	Wolfwil
+2421	SO	Aedermannsdorf
+2422	SO	Balsthal
+2423	SO	Gänsbrunnen
+2424	SO	Herbetswil
+2425	SO	Holderbank (SO)
+2426	SO	Laupersdorf
+2427	SO	Matzendorf
+2428	SO	Mümliswil-Ramiswil
+2429	SO	Welschenrohr
+2445	SO	Biezwil
+2455	SO	Lüterkofen-Ichertswil
+2456	SO	Lüterswil-Gächliwil
+2457	SO	Messen
+2461	SO	Schnottwil
+2463	SO	Unterramsern
+2464	SO	Lüsslingen-Nennigkofen
+2465	SO	Buchegg
+2471	SO	Bättwil
+2472	SO	Büren (SO)
+2473	SO	Dornach
+2474	SO	Gempen
+2475	SO	Hochwald
+2476	SO	Hofstetten-Flüh
+2477	SO	Metzerlen-Mariastein
+2478	SO	Nuglar-St. Pantaleon
+2479	SO	Rodersdorf
+2480	SO	Seewen
+2481	SO	Witterswil
+2491	SO	Hauenstein-Ifenthal
+2492	SO	Kienberg
+2493	SO	Lostorf
+2495	SO	Niedergösgen
+2497	SO	Obergösgen
+2498	SO	Rohr (SO)
+2499	SO	Stüsslingen
+2500	SO	Trimbach
+2501	SO	Winznau
+2502	SO	Wisen (SO)
+2503	SO	Erlinsbach (SO)
+2511	SO	Aeschi (SO)
+2513	SO	Biberist
+2514	SO	Bolken
+2516	SO	Deitingen
+2517	SO	Derendingen
+2518	SO	Etziken
+2519	SO	Gerlafingen
+2520	SO	Halten
+2523	SO	Horriwil
+2524	SO	Hüniken
+2525	SO	Kriegstetten
+2526	SO	Lohn-Ammannsegg
+2527	SO	Luterbach
+2528	SO	Obergerlafingen
+2529	SO	Oekingen
+2530	SO	Recherswil
+2532	SO	Subingen
+2534	SO	Zuchwil
+2535	SO	Drei Höfe
+2541	SO	Balm bei Günsberg
+2542	SO	Bellach
+2543	SO	Bettlach
+2544	SO	Feldbrunnen-St. Niklaus
+2545	SO	Flumenthal
+2546	SO	Grenchen
+2547	SO	Günsberg
+2548	SO	Hubersdorf
+2549	SO	Kammersrohr
+2550	SO	Langendorf
+2551	SO	Lommiswil
+2553	SO	Oberdorf (SO)
+2554	SO	Riedholz
+2555	SO	Rüttenen
+2556	SO	Selzach
+2571	SO	Boningen
+2572	SO	Däniken
+2573	SO	Dulliken
+2574	SO	Eppenberg-Wöschnau
+2575	SO	Fulenbach
+2576	SO	Gretzenbach
+2578	SO	Gunzgen
+2579	SO	Hägendorf
+2580	SO	Kappel (SO)
+2581	SO	Olten
+2582	SO	Rickenbach (SO)
+2583	SO	Schönenwerd
+2584	SO	Starrkirch-Wil
+2585	SO	Walterswil (SO)
+2586	SO	Wangen bei Olten
+2601	SO	Solothurn
+2611	SO	Bärschwil
+2612	SO	Beinwil (SO)
+2613	SO	Breitenbach
+2614	SO	Büsserach
+2615	SO	Erschwil
+2616	SO	Fehren
+2617	SO	Grindel
+2618	SO	Himmelried
+2619	SO	Kleinlützel
+2620	SO	Meltingen
+2621	SO	Nunningen
+2622	SO	Zullwil
+2701	BS	Basel
+2702	BS	Bettingen
+2703	BS	Riehen
+2761	BL	Aesch (BL)
+2762	BL	Allschwil
+2763	BL	Arlesheim
+2764	BL	Biel-Benken (BL)
+2765	BL	Binningen
+2766	BL	Birsfelden
+2767	BL	Bottmingen
+2768	BL	Ettingen
+2769	BL	Münchenstein
+2770	BL	Muttenz
+2771	BL	Oberwil (BL)
+2772	BL	Pfeffingen
+2773	BL	Reinach (BL)
+2774	BL	Schönenbuch
+2775	BL	Therwil
+2781	BL	Blauen
+2782	BL	Brislach
+2783	BL	Burg im Leimental
+2784	BL	Dittingen
+2785	BL	Duggingen
+2786	BL	Grellingen
+2787	BL	Laufen
+2788	BL	Liesberg
+2789	BL	Nenzlingen
+2790	BL	Roggenburg
+2791	BL	Röschenz
+2792	BL	Wahlen
+2793	BL	Zwingen
+2821	BL	Arisdorf
+2822	BL	Augst
+2823	BL	Bubendorf
+2824	BL	Frenkendorf
+2825	BL	Füllinsdorf
+2826	BL	Giebenach
+2827	BL	Hersberg
+2828	BL	Lausen
+2829	BL	Liestal
+2830	BL	Lupsingen
+2831	BL	Pratteln
+2832	BL	Ramlinsburg
+2833	BL	Seltisberg
+2834	BL	Ziefen
+2841	BL	Anwil
+2842	BL	Böckten
+2843	BL	Buckten
+2844	BL	Buus
+2845	BL	Diepflingen
+2846	BL	Gelterkinden
+2847	BL	Häfelfingen
+2848	BL	Hemmiken
+2849	BL	Itingen
+2850	BL	Känerkinden
+2851	BL	Kilchberg (BL)
+2852	BL	Läufelfingen
+2853	BL	Maisprach
+2854	BL	Nusshof
+2855	BL	Oltingen
+2856	BL	Ormalingen
+2857	BL	Rickenbach (BL)
+2858	BL	Rothenfluh
+2859	BL	Rümlingen
+2860	BL	Rünenberg
+2861	BL	Sissach
+2862	BL	Tecknau
+2863	BL	Tenniken
+2864	BL	Thürnen
+2865	BL	Wenslingen
+2866	BL	Wintersingen
+2867	BL	Wittinsburg
+2868	BL	Zeglingen
+2869	BL	Zunzgen
+2881	BL	Arboldswil
+2882	BL	Bennwil
+2883	BL	Bretzwil
+2884	BL	Diegten
+2885	BL	Eptingen
+2886	BL	Hölstein
+2887	BL	Lampenberg
+2888	BL	Langenbruck
+2889	BL	Lauwil
+2890	BL	Liedertswil
+2891	BL	Niederdorf
+2892	BL	Oberdorf (BL)
+2893	BL	Reigoldswil
+2894	BL	Titterten
+2895	BL	Waldenburg
+2901	SH	Gächlingen
+2903	SH	Löhningen
+2904	SH	Neunkirch
+2914	SH	Büttenhardt
+2915	SH	Dörflingen
+2917	SH	Lohn (SH)
+2919	SH	Stetten (SH)
+2920	SH	Thayngen
+2931	SH	Bargen (SH)
+2932	SH	Beringen
+2933	SH	Buchberg
+2936	SH	Merishausen
+2937	SH	Neuhausen am Rheinfall
+2938	SH	Rüdlingen
+2939	SH	Schaffhausen
+2951	SH	Beggingen
+2952	SH	Schleitheim
+2953	SH	Siblingen
+2961	SH	Buch (SH)
+2962	SH	Hemishofen
+2963	SH	Ramsen
+2964	SH	Stein am Rhein
+2971	SH	Hallau
+2972	SH	Oberhallau
+2973	SH	Trasadingen
+2974	SH	Wilchingen
+3001	AR	Herisau
+3002	AR	Hundwil
+3003	AR	Schönengrund
+3004	AR	Schwellbrunn
+3005	AR	Stein (AR)
+3006	AR	Urnäsch
+3007	AR	Waldstatt
+3021	AR	Bühler
+3022	AR	Gais
+3023	AR	Speicher
+3024	AR	Teufen (AR)
+3025	AR	Trogen
+3031	AR	Grub (AR)
+3032	AR	Heiden
+3033	AR	Lutzenberg
+3034	AR	Rehetobel
+3035	AR	Reute (AR)
+3036	AR	Wald (AR)
+3037	AR	Walzenhausen
+3038	AR	Wolfhalden
+3101	AI	Appenzell
+3102	AI	Gonten
+3103	AI	Rüte
+3104	AI	Schlatt-Haslen
+3105	AI	Schwende
+3111	AI	Oberegg
+3201	SG	Häggenschwil
+3202	SG	Muolen
+3203	SG	St. Gallen
+3204	SG	Wittenbach
+3211	SG	Berg (SG)
+3212	SG	Eggersriet
+3213	SG	Goldach
+3214	SG	Mörschwil
+3215	SG	Rorschach
+3216	SG	Rorschacherberg
+3217	SG	Steinach
+3218	SG	Tübach
+3219	SG	Untereggen
+3231	SG	Au (SG)
+3232	SG	Balgach
+3233	SG	Berneck
+3234	SG	Diepoldsau
+3235	SG	Rheineck
+3236	SG	St. Margrethen
+3237	SG	Thal
+3238	SG	Widnau
+3251	SG	Altstätten
+3252	SG	Eichberg
+3253	SG	Marbach (SG)
+3254	SG	Oberriet (SG)
+3255	SG	Rebstein
+3256	SG	Rüthi (SG)
+3271	SG	Buchs (SG)
+3272	SG	Gams
+3273	SG	Grabs
+3274	SG	Sennwald
+3275	SG	Sevelen
+3276	SG	Wartau
+3291	SG	Bad Ragaz
+3292	SG	Flums
+3293	SG	Mels
+3294	SG	Pfäfers
+3295	SG	Quarten
+3296	SG	Sargans
+3297	SG	Vilters-Wangs
+3298	SG	Walenstadt
+3311	SG	Amden
+3312	SG	Benken (SG)
+3313	SG	Kaltbrunn
+3315	SG	Schänis
+3316	SG	Weesen
+3338	SG	Schmerikon
+3339	SG	Uznach
+3340	SG	Rapperswil-Jona
+3341	SG	Gommiswald
+3342	SG	Eschenbach (SG)
+3352	SG	Ebnat-Kappel
+3359	SG	Wildhaus-Alt St. Johann
+3360	SG	Nesslau
+3372	SG	Hemberg
+3374	SG	Lichtensteig
+3375	SG	Oberhelfenschwil
+3378	SG	Neckertal
+3379	SG	Wattwil
+3392	SG	Kirchberg (SG)
+3393	SG	Lütisburg
+3394	SG	Mosnang
+3395	SG	Bütschwil-Ganterschwil
+3401	SG	Degersheim
+3402	SG	Flawil
+3405	SG	Jonschwil
+3407	SG	Oberuzwil
+3408	SG	Uzwil
+3422	SG	Niederbüren
+3423	SG	Niederhelfenschwil
+3424	SG	Oberbüren
+3426	SG	Zuzwil (SG)
+3427	SG	Wil (SG)
+3441	SG	Andwil (SG)
+3442	SG	Gaiserwald
+3443	SG	Gossau (SG)
+3444	SG	Waldkirch
+3506	GR	Vaz/Obervaz
+3513	GR	Lantsch/Lenz
+3514	GR	Schmitten (GR)
+3542	GR	Albula/Alvra
+3543	GR	Surses
+3544	GR	Bergün Filisur
+3551	GR	Brusio
+3561	GR	Poschiavo
+3572	GR	Falera
+3575	GR	Laax
+3581	GR	Sagogn
+3582	GR	Schluein
+3603	GR	Vals
+3618	GR	Lumnezia
+3619	GR	Ilanz/Glion
+3633	GR	Fürstenau
+3637	GR	Rothenbrunnen
+3638	GR	Scharans
+3640	GR	Sils im Domleschg
+3661	GR	Cazis
+3662	GR	Flerden
+3663	GR	Masein
+3668	GR	Thusis
+3669	GR	Tschappina
+3670	GR	Urmein
+3672	GR	Safiental
+3673	GR	Domleschg
+3681	GR	Avers
+3691	GR	Hinterrhein
+3693	GR	Nufenen
+3694	GR	Splügen
+3695	GR	Sufers
+3701	GR	Andeer
+3703	GR	Casti-Wergenstein
+3705	GR	Donat
+3707	GR	Lohn (GR)
+3708	GR	Mathon
+3711	GR	Rongellen
+3712	GR	Zillis-Reischen
+3713	GR	Ferrera
+3721	GR	Bonaduz
+3722	GR	Domat/Ems
+3723	GR	Rhäzüns
+3731	GR	Felsberg
+3732	GR	Flims
+3733	GR	Tamins
+3734	GR	Trin
+3746	GR	Zernez
+3752	GR	Samnaun
+3762	GR	Scuol
+3764	GR	Valsot
+3781	GR	Bever
+3782	GR	Celerina/Schlarigna
+3783	GR	Madulain
+3784	GR	Pontresina
+3785	GR	La Punt-Chamues-ch
+3786	GR	Samedan
+3787	GR	St. Moritz
+3788	GR	S-chanf
+3789	GR	Sils im Engadin/Segl
+3790	GR	Silvaplana
+3791	GR	Zuoz
+3792	GR	Bregaglia
+3804	GR	Buseno
+3805	GR	Castaneda
+3808	GR	Rossa
+3810	GR	Santa Maria in Calanca
+3821	GR	Lostallo
+3822	GR	Mesocco
+3823	GR	Soazza
+3831	GR	Cama
+3832	GR	Grono
+3834	GR	Roveredo (GR)
+3835	GR	San Vittore
+3837	GR	Calanca
+3847	GR	Val Müstair
+3851	GR	Davos
+3861	GR	Fideris
+3862	GR	Furna
+3863	GR	Jenaz
+3871	GR	Klosters-Serneus
+3881	GR	Conters im Prättigau
+3882	GR	Küblis
+3891	GR	Luzein
+3901	GR	Chur
+3911	GR	Churwalden
+3921	GR	Arosa
+3926	GR	Maladers
+3932	GR	Tschiertschen-Praden
+3941	GR	Haldenstein
+3945	GR	Trimmis
+3946	GR	Untervaz
+3947	GR	Zizers
+3951	GR	Fläsch
+3952	GR	Jenins
+3953	GR	Maienfeld
+3954	GR	Malans
+3955	GR	Landquart
+3961	GR	Grüsch
+3962	GR	Schiers
+3972	GR	Seewis im Prättigau
+3981	GR	Breil/Brigels
+3982	GR	Disentis/Mustér
+3983	GR	Medel (Lucmagn)
+3985	GR	Sumvitg
+3986	GR	Tujetsch
+3987	GR	Trun
+3988	GR	Obersaxen Mundaun
+4001	AG	Aarau
+4002	AG	Biberstein
+4003	AG	Buchs (AG)
+4004	AG	Densbüren
+4005	AG	Erlinsbach (AG)
+4006	AG	Gränichen
+4007	AG	Hirschthal
+4008	AG	Küttigen
+4009	AG	Muhen
+4010	AG	Oberentfelden
+4012	AG	Suhr
+4013	AG	Unterentfelden
+4021	AG	Baden
+4022	AG	Bellikon
+4023	AG	Bergdietikon
+4024	AG	Birmenstorf (AG)
+4026	AG	Ennetbaden
+4027	AG	Fislisbach
+4028	AG	Freienwil
+4029	AG	Gebenstorf
+4030	AG	Killwangen
+4031	AG	Künten
+4032	AG	Mägenwil
+4033	AG	Mellingen
+4034	AG	Neuenhof
+4035	AG	Niederrohrdorf
+4037	AG	Oberrohrdorf
+4038	AG	Obersiggenthal
+4039	AG	Remetschwil
+4040	AG	Spreitenbach
+4041	AG	Stetten (AG)
+4042	AG	Turgi
+4044	AG	Untersiggenthal
+4045	AG	Wettingen
+4046	AG	Wohlenschwil
+4047	AG	Würenlingen
+4048	AG	Würenlos
+4049	AG	Ehrendingen
+4061	AG	Arni (AG)
+4062	AG	Berikon
+4063	AG	Bremgarten (AG)
+4064	AG	Büttikon
+4065	AG	Dottikon
+4066	AG	Eggenwil
+4067	AG	Fischbach-Göslikon
+4068	AG	Hägglingen
+4071	AG	Jonen
+4072	AG	Niederwil (AG)
+4073	AG	Oberlunkhofen
+4074	AG	Oberwil-Lieli
+4075	AG	Rudolfstetten-Friedlisberg
+4076	AG	Sarmenstorf
+4077	AG	Tägerig
+4078	AG	Uezwil
+4079	AG	Unterlunkhofen
+4080	AG	Villmergen
+4081	AG	Widen
+4082	AG	Wohlen (AG)
+4083	AG	Zufikon
+4084	AG	Islisberg
+4091	AG	Auenstein
+4092	AG	Birr
+4093	AG	Birrhard
+4094	AG	Bözen
+4095	AG	Brugg
+4096	AG	Effingen
+4097	AG	Elfingen
+4099	AG	Habsburg
+4100	AG	Hausen (AG)
+4104	AG	Lupfig
+4105	AG	Mandach
+4106	AG	Mönthal
+4107	AG	Mülligen
+4110	AG	Remigen
+4111	AG	Riniken
+4112	AG	Rüfenach
+4114	AG	Schinznach-Bad
+4117	AG	Thalheim (AG)
+4120	AG	Veltheim (AG)
+4121	AG	Villigen
+4122	AG	Villnachern
+4123	AG	Windisch
+4124	AG	Bözberg
+4125	AG	Schinznach
+4131	AG	Beinwil am See
+4132	AG	Birrwil
+4133	AG	Burg (AG)
+4134	AG	Dürrenäsch
+4135	AG	Gontenschwil
+4136	AG	Holziken
+4137	AG	Leimbach (AG)
+4138	AG	Leutwil
+4139	AG	Menziken
+4140	AG	Oberkulm
+4141	AG	Reinach (AG)
+4142	AG	Schlossrued
+4143	AG	Schmiedrued
+4144	AG	Schöftland
+4145	AG	Teufenthal (AG)
+4146	AG	Unterkulm
+4147	AG	Zetzwil
+4161	AG	Eiken
+4163	AG	Frick
+4164	AG	Gansingen
+4165	AG	Gipf-Oberfrick
+4166	AG	Herznach
+4167	AG	Hornussen
+4169	AG	Kaisten
+4170	AG	Laufenburg
+4172	AG	Münchwilen (AG)
+4173	AG	Oberhof
+4175	AG	Oeschgen
+4176	AG	Schwaderloch
+4177	AG	Sisseln
+4179	AG	Ueken
+4181	AG	Wittnau
+4182	AG	Wölflinswil
+4183	AG	Zeihen
+4184	AG	Mettauertal
+4191	AG	Ammerswil
+4192	AG	Boniswil
+4193	AG	Brunegg
+4194	AG	Dintikon
+4195	AG	Egliswil
+4196	AG	Fahrwangen
+4197	AG	Hallwil
+4198	AG	Hendschiken
+4199	AG	Holderbank (AG)
+4200	AG	Hunzenschwil
+4201	AG	Lenzburg
+4202	AG	Meisterschwanden
+4203	AG	Möriken-Wildegg
+4204	AG	Niederlenz
+4205	AG	Othmarsingen
+4206	AG	Rupperswil
+4207	AG	Schafisheim
+4208	AG	Seengen
+4209	AG	Seon
+4210	AG	Staufen
+4221	AG	Abtwil
+4222	AG	Aristau
+4223	AG	Auw
+4224	AG	Beinwil (Freiamt)
+4226	AG	Besenbüren
+4227	AG	Bettwil
+4228	AG	Boswil
+4229	AG	Bünzen
+4230	AG	Buttwil
+4231	AG	Dietwil
+4232	AG	Geltwil
+4233	AG	Kallern
+4234	AG	Merenschwand
+4235	AG	Mühlau
+4236	AG	Muri (AG)
+4237	AG	Oberrüti
+4238	AG	Rottenschwil
+4239	AG	Sins
+4240	AG	Waltenschwil
+4251	AG	Hellikon
+4252	AG	Kaiseraugst
+4253	AG	Magden
+4254	AG	Möhlin
+4255	AG	Mumpf
+4256	AG	Obermumpf
+4257	AG	Olsberg
+4258	AG	Rheinfelden
+4259	AG	Schupfart
+4260	AG	Stein (AG)
+4261	AG	Wallbach
+4262	AG	Wegenstetten
+4263	AG	Zeiningen
+4264	AG	Zuzgen
+4271	AG	Aarburg
+4272	AG	Attelwil
+4273	AG	Bottenwil
+4274	AG	Brittnau
+4275	AG	Kirchleerau
+4276	AG	Kölliken
+4277	AG	Moosleerau
+4279	AG	Murgenthal
+4280	AG	Oftringen
+4281	AG	Reitnau
+4282	AG	Rothrist
+4283	AG	Safenwil
+4284	AG	Staffelbach
+4285	AG	Strengelbach
+4286	AG	Uerkheim
+4287	AG	Vordemwald
+4288	AG	Wiliberg
+4289	AG	Zofingen
+4301	AG	Baldingen
+4302	AG	Böbikon
+4303	AG	Böttstein
+4304	AG	Döttingen
+4305	AG	Endingen
+4306	AG	Fisibach
+4307	AG	Full-Reuenthal
+4308	AG	Kaiserstuhl
+4309	AG	Klingnau
+4310	AG	Koblenz
+4311	AG	Leibstadt
+4312	AG	Lengnau (AG)
+4313	AG	Leuggern
+4314	AG	Mellikon
+4315	AG	Rekingen (AG)
+4316	AG	Rietheim
+4317	AG	Rümikon
+4318	AG	Schneisingen
+4319	AG	Siglistorf
+4320	AG	Tegerfelden
+4322	AG	Wislikofen
+4323	AG	Bad Zurzach
+4401	TG	Arbon
+4406	TG	Dozwil
+4411	TG	Egnach
+4416	TG	Hefenhofen
+4421	TG	Horn
+4426	TG	Kesswil
+4431	TG	Roggwil (TG)
+4436	TG	Romanshorn
+4441	TG	Salmsach
+4446	TG	Sommeri
+4451	TG	Uttwil
+4461	TG	Amriswil
+4471	TG	Bischofszell
+4476	TG	Erlen
+4486	TG	Hauptwil-Gottshaus
+4495	TG	Hohentannen
+4501	TG	Kradolf-Schönenberg
+4506	TG	Sulgen
+4511	TG	Zihlschlacht-Sitterdorf
+4536	TG	Basadingen-Schlattingen
+4545	TG	Diessenhofen
+4546	TG	Schlatt (TG)
+4551	TG	Aadorf
+4561	TG	Felben-Wellhausen
+4566	TG	Frauenfeld
+4571	TG	Gachnang
+4590	TG	Hüttlingen
+4591	TG	Matzingen
+4601	TG	Neunforn
+4606	TG	Stettfurt
+4611	TG	Thundorf
+4616	TG	Uesslingen-Buch
+4621	TG	Warth-Weiningen
+4641	TG	Altnau
+4643	TG	Bottighofen
+4646	TG	Ermatingen
+4651	TG	Gottlieben
+4656	TG	Güttingen
+4666	TG	Kemmental
+4671	TG	Kreuzlingen
+4681	TG	Langrickenbach
+4683	TG	Lengwil
+4691	TG	Münsterlingen
+4696	TG	Tägerwilen
+4701	TG	Wäldi
+4711	TG	Affeltrangen
+4716	TG	Bettwiesen
+4721	TG	Bichelsee-Balterswil
+4723	TG	Braunau
+4724	TG	Eschlikon
+4726	TG	Fischingen
+4741	TG	Lommis
+4746	TG	Münchwilen (TG)
+4751	TG	Rickenbach (TG)
+4756	TG	Schönholzerswilen
+4761	TG	Sirnach
+4776	TG	Tobel-Tägerschen
+4781	TG	Wängi
+4786	TG	Wilen (TG)
+4791	TG	Wuppenau
+4801	TG	Berlingen
+4806	TG	Eschenz
+4811	TG	Herdern
+4816	TG	Homburg
+4821	TG	Hüttwilen
+4826	TG	Mammern
+4831	TG	Müllheim
+4841	TG	Pfyn
+4846	TG	Raperswilen
+4851	TG	Salenstein
+4864	TG	Steckborn
+4871	TG	Wagenhausen
+4881	TG	Amlikon-Bissegg
+4891	TG	Berg (TG)
+4901	TG	Birwinken
+4911	TG	Bürglen (TG)
+4921	TG	Bussnang
+4941	TG	Märstetten
+4946	TG	Weinfelden
+4951	TG	Wigoltingen
+5001	TI	Arbedo-Castione
+5002	TI	Bellinzona
+5003	TI	Cadenazzo
+5009	TI	Isone
+5010	TI	Lumino
+5017	TI	Sant'Antonino
+5048	TI	Acquarossa
+5049	TI	Blenio
+5050	TI	Serravalle
+5061	TI	Airolo
+5063	TI	Bedretto
+5064	TI	Bodio
+5071	TI	Dalpe
+5072	TI	Faido
+5073	TI	Giornico
+5076	TI	Personico
+5077	TI	Pollegio
+5078	TI	Prato (Leventina)
+5079	TI	Quinto
+5091	TI	Ascona
+5095	TI	Brione (Verzasca)
+5096	TI	Brione sopra Minusio
+5097	TI	Brissago
+5102	TI	Corippo
+5105	TI	Frasco
+5108	TI	Gordola
+5112	TI	Lavertezzo
+5113	TI	Locarno
+5115	TI	Losone
+5117	TI	Mergoscia
+5118	TI	Minusio
+5120	TI	Muralto
+5121	TI	Orselina
+5125	TI	Ronco sopra Ascona
+5129	TI	Sonogno
+5131	TI	Tenero-Contra
+5135	TI	Vogorno
+5136	TI	Onsernone
+5138	TI	Cugnasco-Gerra
+5141	TI	Agno
+5143	TI	Aranno
+5144	TI	Arogno
+5146	TI	Astano
+5148	TI	Bedano
+5149	TI	Bedigliora
+5151	TI	Bioggio
+5154	TI	Bissone
+5160	TI	Brusino Arsizio
+5161	TI	Cademario
+5162	TI	Cadempino
+5167	TI	Canobbio
+5171	TI	Caslano
+5176	TI	Comano
+5178	TI	Croglio
+5180	TI	Cureglia
+5181	TI	Curio
+5186	TI	Grancia
+5187	TI	Gravesano
+5189	TI	Lamone
+5192	TI	Lugano
+5193	TI	Magliaso
+5194	TI	Manno
+5195	TI	Maroggia
+5196	TI	Massagno
+5197	TI	Melano
+5198	TI	Melide
+5199	TI	Mezzovico-Vira
+5200	TI	Miglieglia
+5202	TI	Monteggio
+5203	TI	Morcote
+5205	TI	Muzzano
+5206	TI	Neggio
+5207	TI	Novaggio
+5208	TI	Origlio
+5210	TI	Paradiso
+5212	TI	Ponte Capriasca
+5213	TI	Ponte Tresa
+5214	TI	Porza
+5216	TI	Pura
+5219	TI	Rovio
+5221	TI	Savosa
+5222	TI	Sessa
+5225	TI	Sorengo
+5226	TI	Capriasca
+5227	TI	Torricella-Taverne
+5230	TI	Vernate
+5231	TI	Vezia
+5233	TI	Vico Morcote
+5236	TI	Collina d'Oro
+5237	TI	Alto Malcantone
+5238	TI	Monteceneri
+5242	TI	Balerna
+5249	TI	Castel San Pietro
+5250	TI	Chiasso
+5251	TI	Coldrerio
+5254	TI	Mendrisio
+5257	TI	Morbio Inferiore
+5260	TI	Novazzano
+5263	TI	Riva San Vitale
+5266	TI	Stabio
+5268	TI	Vacallo
+5269	TI	Breggia
+5281	TI	Biasca
+5287	TI	Riviera
+5304	TI	Bosco/Gurin
+5307	TI	Campo (Vallemaggia)
+5309	TI	Cerentino
+5310	TI	Cevio
+5315	TI	Linescio
+5317	TI	Maggia
+5323	TI	Lavizzara
+5324	TI	Avegno Gordevio
+5396	TI	Terre di Pedemonte
+5397	TI	Centovalli
+5398	TI	Gambarogno
+5401	VD	Aigle
+5402	VD	Bex
+5403	VD	Chessel
+5404	VD	Corbeyrier
+5405	VD	Gryon
+5406	VD	Lavey-Morcles
+5407	VD	Leysin
+5408	VD	Noville
+5409	VD	Ollon
+5410	VD	Ormont-Dessous
+5411	VD	Ormont-Dessus
+5412	VD	Rennaz
+5413	VD	Roche (VD)
+5414	VD	Villeneuve (VD)
+5415	VD	Yvorne
+5421	VD	Apples
+5422	VD	Aubonne
+5423	VD	Ballens
+5424	VD	Berolle
+5425	VD	Bière
+5426	VD	Bougy-Villars
+5427	VD	Féchy
+5428	VD	Gimel
+5429	VD	Longirod
+5430	VD	Marchissy
+5431	VD	Mollens (VD)
+5432	VD	Montherod
+5434	VD	Saint-George
+5435	VD	Saint-Livres
+5436	VD	Saint-Oyens
+5437	VD	Saubraz
+5451	VD	Avenches
+5456	VD	Cudrefin
+5458	VD	Faoug
+5464	VD	Vully-les-Lacs
+5471	VD	Bettens
+5472	VD	Bournens
+5473	VD	Boussens
+5474	VD	La Chaux (Cossonay)
+5475	VD	Chavannes-le-Veyron
+5476	VD	Chevilly
+5477	VD	Cossonay
+5478	VD	Cottens (VD)
+5479	VD	Cuarnens
+5480	VD	Daillens
+5481	VD	Dizy
+5482	VD	Eclépens
+5483	VD	Ferreyres
+5484	VD	Gollion
+5485	VD	Grancy
+5486	VD	L'Isle
+5487	VD	Lussery-Villars
+5488	VD	Mauraz
+5489	VD	Mex (VD)
+5490	VD	Moiry
+5491	VD	Mont-la-Ville
+5492	VD	Montricher
+5493	VD	Orny
+5494	VD	Pampigny
+5495	VD	Penthalaz
+5496	VD	Penthaz
+5497	VD	Pompaples
+5498	VD	La Sarraz
+5499	VD	Senarclens
+5500	VD	Sévery
+5501	VD	Sullens
+5503	VD	Vufflens-la-Ville
+5511	VD	Assens
+5512	VD	Bercher
+5513	VD	Bioley-Orjulaz
+5514	VD	Bottens
+5515	VD	Bretigny-sur-Morrens
+5516	VD	Cugy (VD)
+5518	VD	Echallens
+5520	VD	Essertines-sur-Yverdon
+5521	VD	Etagnières
+5522	VD	Fey
+5523	VD	Froideville
+5527	VD	Morrens (VD)
+5529	VD	Oulens-sous-Echallens
+5530	VD	Pailly
+5531	VD	Penthéréaz
+5533	VD	Poliez-Pittet
+5534	VD	Rueyres
+5535	VD	Saint-Barthélemy (VD)
+5537	VD	Villars-le-Terroir
+5539	VD	Vuarrens
+5540	VD	Montilliez
+5541	VD	Goumoëns
+5551	VD	Bonvillars
+5552	VD	Bullet
+5553	VD	Champagne
+5554	VD	Concise
+5555	VD	Corcelles-près-Concise
+5556	VD	Fiez
+5557	VD	Fontaines-sur-Grandson
+5559	VD	Giez
+5560	VD	Grandevent
+5561	VD	Grandson
+5562	VD	Mauborget
+5563	VD	Mutrux
+5564	VD	Novalles
+5565	VD	Onnens (VD)
+5566	VD	Provence
+5568	VD	Sainte-Croix
+5571	VD	Tévenon
+5581	VD	Belmont-sur-Lausanne
+5582	VD	Cheseaux-sur-Lausanne
+5583	VD	Crissier
+5584	VD	Epalinges
+5585	VD	Jouxtens-Mézery
+5586	VD	Lausanne
+5587	VD	Le Mont-sur-Lausanne
+5588	VD	Paudex
+5589	VD	Prilly
+5590	VD	Pully
+5591	VD	Renens (VD)
+5592	VD	Romanel-sur-Lausanne
+5601	VD	Chexbres
+5604	VD	Forel (Lavaux)
+5606	VD	Lutry
+5607	VD	Puidoux
+5609	VD	Rivaz
+5610	VD	Saint-Saphorin (Lavaux)
+5611	VD	Savigny
+5613	VD	Bourg-en-Lavaux
+5621	VD	Aclens
+5622	VD	Bremblens
+5623	VD	Buchillon
+5624	VD	Bussigny
+5625	VD	Bussy-Chardonney
+5627	VD	Chavannes-près-Renens
+5628	VD	Chigny
+5629	VD	Clarmont
+5631	VD	Denens
+5632	VD	Denges
+5633	VD	Echandens
+5634	VD	Echichens
+5635	VD	Ecublens (VD)
+5636	VD	Etoy
+5637	VD	Lavigny
+5638	VD	Lonay
+5639	VD	Lully (VD)
+5640	VD	Lussy-sur-Morges
+5642	VD	Morges
+5643	VD	Préverenges
+5644	VD	Reverolle
+5645	VD	Romanel-sur-Morges
+5646	VD	Saint-Prex
+5648	VD	Saint-Sulpice (VD)
+5649	VD	Tolochenaz
+5650	VD	Vaux-sur-Morges
+5651	VD	Villars-Sainte-Croix
+5652	VD	Villars-sous-Yens
+5653	VD	Vufflens-le-Château
+5654	VD	Vullierens
+5655	VD	Yens
+5661	VD	Boulens
+5663	VD	Bussy-sur-Moudon
+5665	VD	Chavannes-sur-Moudon
+5669	VD	Curtilles
+5671	VD	Dompierre (VD)
+5673	VD	Hermenches
+5674	VD	Lovatens
+5675	VD	Lucens
+5678	VD	Moudon
+5680	VD	Ogens
+5683	VD	Prévonloup
+5684	VD	Rossenges
+5688	VD	Syens
+5690	VD	Villars-le-Comte
+5692	VD	Vucherens
+5693	VD	Montanaire
+5701	VD	Arnex-sur-Nyon
+5702	VD	Arzier-Le Muids
+5703	VD	Bassins
+5704	VD	Begnins
+5705	VD	Bogis-Bossey
+5706	VD	Borex
+5707	VD	Chavannes-de-Bogis
+5708	VD	Chavannes-des-Bois
+5709	VD	Chéserex
+5710	VD	Coinsins
+5711	VD	Commugny
+5712	VD	Coppet
+5713	VD	Crans-près-Céligny
+5714	VD	Crassier
+5715	VD	Duillier
+5716	VD	Eysins
+5717	VD	Founex
+5718	VD	Genolier
+5719	VD	Gingins
+5720	VD	Givrins
+5721	VD	Gland
+5722	VD	Grens
+5723	VD	Mies
+5724	VD	Nyon
+5725	VD	Prangins
+5726	VD	La Rippe
+5727	VD	Saint-Cergue
+5728	VD	Signy-Avenex
+5729	VD	Tannay
+5730	VD	Trélex
+5731	VD	Le Vaud
+5732	VD	Vich
+5741	VD	L'Abergement
+5742	VD	Agiez
+5743	VD	Arnex-sur-Orbe
+5744	VD	Ballaigues
+5745	VD	Baulmes
+5746	VD	Bavois
+5747	VD	Bofflens
+5748	VD	Bretonnières
+5749	VD	Chavornay
+5750	VD	Les Clées
+5752	VD	Croy
+5754	VD	Juriens
+5755	VD	Lignerolle
+5756	VD	Montcherand
+5757	VD	Orbe
+5758	VD	La Praz
+5759	VD	Premier
+5760	VD	Rances
+5761	VD	Romainmôtier-Envy
+5762	VD	Sergey
+5763	VD	Valeyres-sous-Rances
+5764	VD	Vallorbe
+5765	VD	Vaulion
+5766	VD	Vuiteboeuf
+5785	VD	Corcelles-le-Jorat
+5788	VD	Essertes
+5790	VD	Maracon
+5792	VD	Montpreveyres
+5798	VD	Ropraz
+5799	VD	Servion
+5803	VD	Vulliens
+5804	VD	Jorat-Menthue
+5805	VD	Oron
+5806	VD	Jorat-Mézières
+5812	VD	Champtauroz
+5813	VD	Chevroux
+5816	VD	Corcelles-près-Payerne
+5817	VD	Grandcour
+5819	VD	Henniez
+5821	VD	Missy
+5822	VD	Payerne
+5827	VD	Trey
+5828	VD	Treytorrens (Payerne)
+5830	VD	Villarzel
+5831	VD	Valbroye
+5841	VD	Château-d'Oex
+5842	VD	Rossinière
+5843	VD	Rougemont
+5851	VD	Allaman
+5852	VD	Bursinel
+5853	VD	Bursins
+5854	VD	Burtigny
+5855	VD	Dully
+5856	VD	Essertines-sur-Rolle
+5857	VD	Gilly
+5858	VD	Luins
+5859	VD	Mont-sur-Rolle
+5860	VD	Perroy
+5861	VD	Rolle
+5862	VD	Tartegnin
+5863	VD	Vinzel
+5871	VD	L'Abbaye
+5872	VD	Le Chenit
+5873	VD	Le Lieu
+5881	VD	Blonay
+5882	VD	Chardonne
+5883	VD	Corseaux
+5884	VD	Corsier-sur-Vevey
+5885	VD	Jongny
+5886	VD	Montreux
+5888	VD	Saint-Légier-La Chiésaz
+5889	VD	La Tour-de-Peilz
+5890	VD	Vevey
+5891	VD	Veytaux
+5902	VD	Belmont-sur-Yverdon
+5903	VD	Bioley-Magnoux
+5904	VD	Chamblon
+5905	VD	Champvent
+5907	VD	Chavannes-le-Chêne
+5908	VD	Chêne-Pâquier
+5909	VD	Cheseaux-Noréaz
+5910	VD	Cronay
+5911	VD	Cuarny
+5912	VD	Démoret
+5913	VD	Donneloye
+5914	VD	Ependes (VD)
+5919	VD	Mathod
+5921	VD	Molondin
+5922	VD	Montagny-près-Yverdon
+5923	VD	Oppens
+5924	VD	Orges
+5925	VD	Orzens
+5926	VD	Pomy
+5928	VD	Rovray
+5929	VD	Suchy
+5930	VD	Suscévaz
+5931	VD	Treycovagnes
+5932	VD	Ursins
+5933	VD	Valeyres-sous-Montagny
+5934	VD	Valeyres-sous-Ursins
+5935	VD	Villars-Epeney
+5937	VD	Vugelles-La Mothe
+5938	VD	Yverdon-les-Bains
+5939	VD	Yvonand
+6002	VS	Brig-Glis
+6004	VS	Eggerberg
+6007	VS	Naters
+6008	VS	Ried-Brig
+6009	VS	Simplon
+6010	VS	Termen
+6011	VS	Zwischbergen
+6021	VS	Ardon
+6022	VS	Chamoson
+6023	VS	Conthey
+6024	VS	Nendaz
+6025	VS	Vétroz
+6031	VS	Bagnes
+6032	VS	Bourg-Saint-Pierre
+6033	VS	Liddes
+6034	VS	Orsières
+6035	VS	Sembrancher
+6036	VS	Vollèges
+6052	VS	Bellwald
+6054	VS	Binn
+6056	VS	Ernen
+6057	VS	Fiesch
+6058	VS	Fieschertal
+6061	VS	Lax
+6076	VS	Obergoms
+6077	VS	Goms
+6082	VS	Ayent
+6083	VS	Evolène
+6084	VS	Hérémence
+6087	VS	Saint-Martin (VS)
+6089	VS	Vex
+6090	VS	Mont-Noble
+6101	VS	Agarn
+6102	VS	Albinen
+6104	VS	Ergisch
+6109	VS	Inden
+6110	VS	Leuk
+6111	VS	Leukerbad
+6112	VS	Oberems
+6113	VS	Salgesch
+6116	VS	Varen
+6117	VS	Guttet-Feschel
+6118	VS	Gampel-Bratsch
+6119	VS	Turtmann-Unterems
+6131	VS	Bovernier
+6132	VS	Charrat
+6133	VS	Fully
+6134	VS	Isérables
+6135	VS	Leytron
+6136	VS	Martigny
+6137	VS	Martigny-Combe
+6139	VS	Riddes
+6140	VS	Saillon
+6141	VS	Saxon
+6142	VS	Trient
+6151	VS	Champéry
+6152	VS	Collombey-Muraz
+6153	VS	Monthey
+6154	VS	Port-Valais
+6155	VS	Saint-Gingolph
+6156	VS	Troistorrents
+6157	VS	Val-d'Illiez
+6158	VS	Vionnaz
+6159	VS	Vouvry
+6172	VS	Bister
+6173	VS	Bitsch
+6177	VS	Grengiols
+6181	VS	Riederalp
+6191	VS	Ausserberg
+6192	VS	Blatten
+6193	VS	Bürchen
+6194	VS	Eischoll
+6195	VS	Ferden
+6197	VS	Kippel
+6198	VS	Niedergesteln
+6199	VS	Raron
+6201	VS	Unterbäch
+6202	VS	Wiler (Lötschen)
+6203	VS	Mörel-Filet
+6204	VS	Saint-Léonard
+6205	VS	Bettmeralp
+6211	VS	Collonges
+6212	VS	Dorénaz
+6213	VS	Evionnaz
+6214	VS	Finhaut
+6215	VS	Massongex
+6217	VS	Saint-Maurice
+6218	VS	Salvan
+6219	VS	Vernayaz
+6220	VS	Vérossaz
+6232	VS	Chalais
+6235	VS	Chippis
+6238	VS	Grône
+6239	VS	Icogne
+6240	VS	Lens
+6241	VS	Miège
+6246	VS	Saint-Léonard
+6248	VS	Sierre
+6249	VS	Venthône
+6250	VS	Veyras
+6252	VS	Anniviers
+6253	VS	Crans-Montana
+6261	VS	Arbaz
+6263	VS	Grimisuat
+6265	VS	Savièse
+6266	VS	Sion
+6267	VS	Veysonnaz
+6281	VS	Baltschieder
+6282	VS	Eisten
+6283	VS	Embd
+6285	VS	Grächen
+6286	VS	Lalden
+6287	VS	Randa
+6288	VS	Saas-Almagell
+6289	VS	Saas-Balen
+6290	VS	Saas-Fee
+6291	VS	Saas-Grund
+6292	VS	St. Niklaus
+6293	VS	Stalden (VS)
+6294	VS	Staldenried
+6295	VS	Täsch
+6296	VS	Törbel
+6297	VS	Visp
+6298	VS	Visperterminen
+6299	VS	Zeneggen
+6300	VS	Zermatt
+6404	NE	Boudry
+6407	NE	Corcelles-Cormondrèche
+6408	NE	Cortaillod
+6412	NE	Peseux
+6413	NE	Rochefort
+6416	NE	Milvignes
+6417	NE	La Grande-Béroche
+6421	NE	La Chaux-de-Fonds
+6422	NE	Les Planchettes
+6423	NE	La Sagne
+6431	NE	Les Brenets
+6432	NE	La Brévine
+6433	NE	Brot-Plamboz
+6434	NE	Le Cerneux-Péquignot
+6435	NE	La Chaux-du-Milieu
+6436	NE	Le Locle
+6437	NE	Les Ponts-de-Martel
+6451	NE	Cornaux
+6452	NE	Cressier (NE)
+6453	NE	Enges
+6454	NE	Hauterive (NE)
+6455	NE	Le Landeron
+6456	NE	Lignières
+6458	NE	Neuchâtel
+6459	NE	Saint-Blaise
+6461	NE	La Tène
+6485	NE	Valangin
+6487	NE	Val-de-Ruz
+6504	NE	La Côte-aux-Fées
+6511	NE	Les Verrières
+6512	NE	Val-de-Travers
+6601	GE	Aire-la-Ville
+6602	GE	Anières
+6603	GE	Avully
+6604	GE	Avusy
+6605	GE	Bardonnex
+6606	GE	Bellevue
+6607	GE	Bernex
+6608	GE	Carouge (GE)
+6609	GE	Cartigny
+6610	GE	Céligny
+6611	GE	Chancy
+6612	GE	Chêne-Bougeries
+6613	GE	Chêne-Bourg
+6614	GE	Choulex
+6615	GE	Collex-Bossy
+6616	GE	Collonge-Bellerive
+6617	GE	Cologny
+6618	GE	Confignon
+6619	GE	Corsier (GE)
+6620	GE	Dardagny
+6621	GE	Genève
+6622	GE	Genthod
+6623	GE	Le Grand-Saconnex
+6624	GE	Gy
+6625	GE	Hermance
+6626	GE	Jussy
+6627	GE	Laconnex
+6628	GE	Lancy
+6629	GE	Meinier
+6630	GE	Meyrin
+6631	GE	Onex
+6632	GE	Perly-Certoux
+6633	GE	Plan-les-Ouates
+6634	GE	Pregny-Chambésy
+6635	GE	Presinge
+6636	GE	Puplinge
+6637	GE	Russin
+6638	GE	Satigny
+6639	GE	Soral
+6640	GE	Thônex
+6641	GE	Troinex
+6642	GE	Vandoeuvres
+6643	GE	Vernier
+6644	GE	Versoix
+6645	GE	Veyrier
+6702	JU	Boécourt
+6703	JU	Bourrignon
+6704	JU	Châtillon (JU)
+6706	JU	Courchapoix
+6708	JU	Courrendlin
+6709	JU	Courroux
+6710	JU	Courtételle
+6711	JU	Delémont
+6712	JU	Develier
+6713	JU	Ederswiler
+6715	JU	Mervelier
+6716	JU	Mettembert
+6718	JU	Movelier
+6719	JU	Pleigne
+6720	JU	Rebeuvelier
+6721	JU	Rossemaison
+6722	JU	Saulcy
+6724	JU	Soyhières
+6728	JU	Vellerat
+6729	JU	Haute-Sorne
+6730	JU	Val Terbi
+6741	JU	Le Bémont (JU)
+6742	JU	Les Bois
+6743	JU	Les Breuleux
+6744	JU	La Chaux-des-Breuleux
+6745	JU	Les Enfers
+6748	JU	Les Genevez (JU)
+6750	JU	Lajoux (JU)
+6751	JU	Montfaucon
+6753	JU	Muriaux
+6754	JU	Le Noirmont
+6757	JU	Saignelégier
+6758	JU	Saint-Brais
+6759	JU	Soubey
+6771	JU	Alle
+6773	JU	Beurnevésin
+6774	JU	Boncourt
+6775	JU	Bonfol
+6778	JU	Bure
+6781	JU	Coeuve
+6782	JU	Cornol
+6783	JU	Courchavon
+6784	JU	Courgenay
+6785	JU	Courtedoux
+6787	JU	Damphreux
+6789	JU	Fahy
+6790	JU	Fontenais
+6792	JU	Grandfontaine
+6793	JU	Lugnez
+6800	JU	Porrentruy
+6806	JU	Vendlincourt
+6807	JU	Basse-Allaine
+6808	JU	Clos du Doubs
+6809	JU	Haute-Ajoie
+6810	JU	La Baroche

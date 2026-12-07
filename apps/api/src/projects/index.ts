@@ -1,5 +1,6 @@
 import { componentLibrary } from "./component-library/index.ts";
 import { globe3d } from "./globe-3d/index.ts";
+import { municipalFinance } from "./municipal-finance/index.ts";
 import { searchCatalogue } from "./search-catalogue/index.ts";
 import { taskBoard } from "./task-board/index.ts";
 import type { ProjectApi } from "./types.ts";
@@ -13,4 +14,5 @@ export const projects: ProjectApi[] = [
   componentLibrary,
   taskBoard,
   searchCatalogue,
+  municipalFinance,
 ];
